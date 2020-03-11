@@ -14,14 +14,14 @@ base64 encoded JSON string
 #### Success
 ```
 {
-  status: 'success' // Idea - maybe a JWT Token?
+  status: 'success' 
 }
 ```
 #### Error
 ```
 {
   error: {
-    message: 'Username is too shart'
+    message: 'failed to sign up'
   }
 }
 ```
