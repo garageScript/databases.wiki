@@ -8,6 +8,8 @@ base64 encoded JSON string
   username: 'username',
   password: 'password'
 }
+```
+
 ## POST `/login`
 Used to log user in.
 ### Request Body
