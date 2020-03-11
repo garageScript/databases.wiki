@@ -77,28 +77,27 @@ base64 encoded JSON string
 }
 ```
 
-## POST `/login`
-Used to log user in.
+## POST `/logout`
+Logout user
 ### Request Body
 ```
 base64 encoded JSON string
 {
-  username: 'username',
-  password: 'password'
+  userId: '1'
 }
 ```
 ### Response
 #### Success
 ```
 {
-  status: 'success' // Idea - maybe a JWT Token?
+  status: 'success' 
 }
 ```
 #### Error
 ```
 {
   error: {
-    message: 'Username is too shart'
+    message: 'failed to logout'
   }
 }
 ```
