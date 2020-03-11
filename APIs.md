@@ -47,7 +47,7 @@ base64 encoded JSON string
 ```
 {
   error: {
-    message: 'Username is too shart'
+    message: 'Username is too short'
   }
 }
 ```
@@ -72,7 +72,7 @@ base64 encoded JSON string
 ```
 {
   error: {
-    message: 'Username is too shart'
+    message: 'Username is too short'
   }
 }
 ```
