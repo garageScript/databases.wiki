@@ -129,3 +129,29 @@ base64 encoded JSON string
 }
 ```
 
+## GET `/databases/directory`
+Get all databases
+### Request Body
+```
+base64 encoded JSON string
+{
+  userId: '1'
+}
+```
+### Response
+#### Success
+```
+{
+  data: [{postgres: {...}}, {mongoDB: {...}}] 
+}
+```
+#### Error
+```
+{
+  error: {
+    message: 'failed to get databases'
+  }
+}
+```
+
+
