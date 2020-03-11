@@ -2,9 +2,9 @@
 APIs you need
 ## POST `/signup`
 Sign up user
-```
 ### Request body
-base64 encoded JSON string 
+```
+dbase64 encoded JSON string 
 {
   username: 'username',
   password: 'password'
