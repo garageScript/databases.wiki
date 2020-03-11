@@ -1,5 +1,5 @@
 ## Login Page
-file:///C:/Users/main/Desktop/UI.PNG
+
 * Has a Username Input and Password Input
 
 * Login Button
