@@ -37,7 +37,7 @@
  2. renders login page
 
 * New Database Button
- - renders Create Database Page
+ 1. renders Create Database Page
 
 
 ## New Database Page
@@ -45,5 +45,5 @@
 * Has inputs for Database Name and Database type
 
 * Create Database Button
- - Depending on DB type, create that database using the db name
- - post DB, get list of active DB and render Database directory page 
+ 1. Depending on DB type, create that database using the db name
+ 2. post DB, get list of active DB and render Database directory page 
