@@ -101,3 +101,31 @@ base64 encoded JSON string
   }
 }
 ```
+
+## POST `/databases`
+Create databases
+### Request Body
+```
+base64 encoded JSON string
+{
+  databaseName: 'c0d3',
+  databaseType: 'postgres',
+  userId: '1',
+}
+```
+### Response
+#### Success
+```
+{
+  status: 'success' 
+}
+```
+#### Error
+```
+{
+  error: {
+    message: 'failed to create database'
+  }
+}
+```
+
