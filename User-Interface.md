@@ -3,29 +3,29 @@
 * Has a Username Input and Password Input
 
 * Login Button
- - takes username Input and Password Input, sends post request with login info in JSON form to database, checks if username 
-   and password match
- - cookies authentication (secondary feature)
- - if Username / password mach, render the database directory page
- - if Username / password don't match, alert credentials don't match
+ 1. takes username Input and Password Input, sends post request with login info in JSON form to database, checks if 
+    username and password match
+ 2. cookies authentication (secondary feature)
+ 3. if Username / password mach, render the database directory page
+ 4. if Username / password don't match, alert credentials don't match
 
 * Sign Up Button
- - renders sign up page
+ 1. renders sign up page
 
 
 ## Sign Up Page
 
 * Has a username input
- - use lodash for timing to check username length requirements
+ 1. use lodash for timing to check username length requirements
 
 * Has Password Input
-- use lodash for timing to check password requirements
+1. use lodash for timing to check password requirements
 
 * Sign Up Button
- - Takes UN and PW input
- - Sends post request to db, checks if UN exists in db
- - if UN exists, alert user to enter new UN
- - if UN doesn't exist, post UN and pw in db, render Database Directory Page
+ 1. Takes UN and PW input
+ 2. Sends post request to db, checks if UN exists in db
+ 3. if UN exists, alert user to enter new UN
+ 4. if UN doesn't exist, post UN and pw in db, render Database Directory Page
 
 
 ## Database Directory Page
@@ -33,8 +33,8 @@
 * displays databases created by user
 
 * Logout Button
- - Changes status of user to logged out
- - renders login page
+ 1. Changes status of user to logged out
+ 2. renders login page
 
 * New Database Button
  - renders Create Database Page
