@@ -4,7 +4,7 @@ APIs you need
 Sign up user
 ### Request body
 ```
-dbase64 encoded JSON string 
+base64 encoded JSON string 
 {
   username: 'username',
   password: 'password'
