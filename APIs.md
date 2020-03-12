@@ -96,14 +96,13 @@ Logout user
 ```
 
 ## POST `/databases`
-Create databases
+Create a database for the currently logged in user
 ### Request Body
 ```
 base64 encoded JSON string
 {
   databaseName: 'c0d3',
   databaseType: 'postgres',
-  userId: '1',
 }
 ```
 ### Response
@@ -123,7 +122,7 @@ base64 encoded JSON string
 ```
 
 ## GET `/databases`
-Get all databases
+Get all databases for the currently logged in user.
 ### Response
 #### Success
 ```
