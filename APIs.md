@@ -79,13 +79,6 @@ base64 encoded JSON string
 
 ## POST `/logout`
 Logout user
-### Request Body
-```
-base64 encoded JSON string
-{
-  userId: '1'
-}
-```
 ### Response
 #### Success
 ```
@@ -129,15 +122,8 @@ base64 encoded JSON string
 }
 ```
 
-## GET `/databases/directory`
+## GET `/databases`
 Get all databases
-### Request Body
-```
-base64 encoded JSON string
-{
-  userId: '1'
-}
-```
 ### Response
 #### Success
 ```
