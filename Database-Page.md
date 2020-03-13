@@ -2,11 +2,13 @@
 
 ## Postgres
 ### User Table 
-![database1](https://user-images.githubusercontent.com/29881336/76578814-ffe7d480-6486-11ea-9ccf-a27ed93aa6b3.PNG)
+![database1](https://user-images.githubusercontent.com/29881336/76583314-1f3a2e00-6496-11ea-8f74-5ae853137617.PNG)
+![database2](https://user-images.githubusercontent.com/29881336/76583317-2103f180-6496-11ea-9c09-8cf95e4b6ef6.PNG)
+![database3](https://user-images.githubusercontent.com/29881336/76583322-22cdb500-6496-11ea-9cda-eda9d60e7628.PNG)
 
 The user table will contain the `id`, `username`, `email`, `databaseId` and `emailToken` of the user. 
 
 ### Database Table
-![database2](https://user-images.githubusercontent.com/29881336/76578815-02e2c500-6487-11ea-815c-fc256d8ed44f.PNG)
+
 
 The database table will contain a `name`and the `password` to get access to that database. 
