@@ -14,4 +14,4 @@ The database table will contain a `name`and the `password` to get access to that
 ### Database Type Table
 ![database2](https://user-images.githubusercontent.com/29881336/76583317-2103f180-6496-11ea-9c09-8cf95e4b6ef6.PNG)
 
-Database type will be linked with the user table to determine which database is being used. 
+Database type will be linked with the user table and will help us prevent duplicates. The database type table will only require a `name` and unique id. 
