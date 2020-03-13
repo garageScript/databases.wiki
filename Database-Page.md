@@ -4,7 +4,7 @@
 ### User 
 ![database1](https://user-images.githubusercontent.com/29881336/76583314-1f3a2e00-6496-11ea-8f74-5ae853137617.PNG)
 
-The user table will contain the `id`, `username`, `email`, `databaseId` and `emailToken` of the user. 
+The user table will contain the `id`, `username`, `email`, `databaseId` and `emailToken` of the user. when a user is created we will initially have databaseId and email token empty until email is confirmed and databaseId will also remain null until a database is created.  
 
 ### Database
 ![database3](https://user-images.githubusercontent.com/29881336/76583322-22cdb500-6496-11ea-9cda-eda9d60e7628.PNG)
