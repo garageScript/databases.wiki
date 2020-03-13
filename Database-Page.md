@@ -1,6 +1,5 @@
 # Databases
 
-![database1](https://user-images.githubusercontent.com/29881336/76571282-5992d380-6474-11ea-8c55-13f4f695ed27.PNG)
+![database1](https://user-images.githubusercontent.com/29881336/76578814-ffe7d480-6486-11ea-9ccf-a27ed93aa6b3.PNG)
 
-
-![database2](https://user-images.githubusercontent.com/29881336/76571288-5d265a80-6474-11ea-9aaf-ad42280a3161.PNG)
+![database2](https://user-images.githubusercontent.com/29881336/76578815-02e2c500-6487-11ea-815c-fc256d8ed44f.PNG)
