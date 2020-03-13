@@ -1,4 +1,4 @@
-# Databases
+# Database
 
 ![database1](https://user-images.githubusercontent.com/29881336/76578814-ffe7d480-6486-11ea-9ccf-a27ed93aa6b3.PNG)
 
