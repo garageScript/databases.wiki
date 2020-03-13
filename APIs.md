@@ -41,7 +41,7 @@ base64 encoded JSON string
 #### Success
 ```
 {
-  status: 'success' // Idea - maybe a JWT Token?
+  status: 'success'
 }
 ```
 #### Error
@@ -78,7 +78,7 @@ base64 encoded JSON string
 }
 ```
 
-## POST `/logout`
+## GET `/logout`
 Logout user
 ### Response
 #### Success
@@ -164,7 +164,7 @@ Get all databases for the currently logged in user.
 }
 ```
 
-## POST `/confirm`
+## GET `/confirm`
 Check if email has been confirmed
 ### Response
 #### Success
