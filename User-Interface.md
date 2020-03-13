@@ -5,12 +5,8 @@
 * Has a Username Input and Password Input
 
 * Login Button
- 1. takes username Input and Password Input, sends post request with login info in JSON form to database, checks if 
-    username and password match
- 2. cookies authentication (secondary feature)
- 3. if Username / password mach, render the database directory page
- 4. if Username / password don't match, alert credentials don't match
-
+ 1. Authentication and Authorization Middleware, take username Input and Password Input, get the user and user access level from session, and check against the user and user access level from a database on the server
+2. Login endpoint. Use post request and pass in the data in the post form. Check the incoming user and password against the user and password stored in a database on there server
 * Sign Up Button
  1. renders sign up page
 
@@ -27,7 +23,11 @@
  1. Takes UN and PW input
  2. Sends post request to db, checks if UN exists in db
  3. if UN exists, alert user to enter new UN
- 4. if UN doesn't exist, post UN and pw in db, render Database Directory Page
+ 4. if UN doesn't exist, post UN and pw in db, render Sign UP Confirmation page
+
+
+** Sign Up Confirmation Page
+1. Button to resend email confirmation
 
 
 ## Database Directory Page
