@@ -1,4 +1,10 @@
 # Database
+## Node-Postgres
+Node-postgres will be used to perform the queries on the tables. Sample code is provided below: 
+[here](https://node-postgres.com/)
+
+```
+```
 
 ## Postgres Tables
 ### User 
