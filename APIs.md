@@ -139,4 +139,31 @@ Get all databases for the currently logged in user.
 }
 ```
 
+## POST `/databases/setup`
+.
+### Request body
+```
+{
+  password: 'c0d3r'
+}
+```
+### Response
+#### Success
+```
+{
+  status: 'success'
+}
+```
+#### Error
+```
+{
+  error: {
+    message: 'database setup failed'
+  }
+}
+```
+
+
+
+
 
