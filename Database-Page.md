@@ -1,9 +1,6 @@
 # Database
 ## Node-Postgres
-Node-postgres [click here](https://node-postgres.com/) will be used to perform the queries on the tables. Sample code is provided below: 
-
-```
-```
+Node-postgres [click here](https://node-postgres.com/) will be used to perform the queries on the tables. 
 
 ## Postgres Tables
 ### User 
