@@ -8,3 +8,5 @@ The user table will contain the `id`, `username`, `email`, `databaseId` and `ema
 
 ### Database Table
 ![database2](https://user-images.githubusercontent.com/29881336/76578815-02e2c500-6487-11ea-815c-fc256d8ed44f.PNG)
+
+The database table will contain a `name`and the `password` to get access to that database. 
