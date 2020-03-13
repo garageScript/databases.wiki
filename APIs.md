@@ -163,6 +163,23 @@ Get all databases for the currently logged in user.
 }
 ```
 
+## POST `/confirm`
+Check if email has been confirmed
+### Response
+#### Success
+```
+{
+  status: 'success'
+}
+```
+#### Error
+```
+{
+  error: {
+    message: 'failed to get databases'
+  }
+}
+```
 
 
 
