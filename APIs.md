@@ -176,7 +176,7 @@ Check if email has been confirmed
 ```
 {
   error: {
-    message: 'failed to get databases'
+    message: 'email was not confirmed'
   }
 }
 ```
