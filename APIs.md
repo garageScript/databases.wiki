@@ -7,7 +7,8 @@ Sign up user
 base64 encoded JSON string 
 {
   username: 'username',
-  password: 'password'
+  password: 'password',
+  email: 'c0de@gmail.com'
 }
 ```
 ### Response
