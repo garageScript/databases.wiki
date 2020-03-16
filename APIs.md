@@ -183,7 +183,7 @@ Check if email has been confirmed
 ```
 
 ## POST `/resend`
-Resend if email has not been confirmed
+Resend if email has expired or not been sent
 ### Request body
 ```
   email: 'jacobjo@gmail.com'
