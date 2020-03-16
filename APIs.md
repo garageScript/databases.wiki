@@ -182,6 +182,25 @@ Check if email has been confirmed
 }
 ```
 
-
-
+## POST `/resend`
+Resend if email has not been confirmed
+### Request body
+```
+  email: 'jacobjo@gmail.com'
+```
+### Response
+#### Success
+```
+{
+  status: 'success'
+}
+```
+#### Error
+```
+{
+  error: {
+    message: 'email was not sent'
+  }
+}
+```
 
