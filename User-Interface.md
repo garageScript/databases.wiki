@@ -1,6 +1,10 @@
 ![image](https://user-images.githubusercontent.com/34151463/76809581-87478780-67a8-11ea-9044-e08ed983a876.png)
 
 ## Landing Page
+* Sign Up Button
+1. GET /signup
+* Login Button
+1. GET /login
 
 ## Login Page
 
@@ -43,7 +47,7 @@
 
 * Create Button
  1. takes input
- 2. POST request with input
+ 2. POST request with input, to create new database
 
 
 ## Database Setup
