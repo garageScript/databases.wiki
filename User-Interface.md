@@ -51,3 +51,5 @@
 * Create Database Button
  1. Depending on DB type, create that database using the db name
  2. post DB, get list of active DB and render Database directory page 
+
+## E-Mail Confirmation
