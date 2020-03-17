@@ -35,21 +35,21 @@
 ## Databases
 
 * displays databases created by user
+* input form to create database
 
 * Logout Button
  1. Changes status of user to logged out
  2. renders login page
 
-* New Database Button
- 1. renders Create Database Page
+* Create Button
+ 1. takes input
+ 2. POST request with input
 
 
-## New Database Page
-
-* Has inputs for Database Name and Database type
-
-* Create Database Button
- 1. Depending on DB type, create that database using the db name
- 2. post DB, get list of active DB and render Database directory page 
+## Database Setup
+* input password
+* Set Button
+ 1. Takes the password input
+ 2. Post request to database and sets the password
 
 ## E-Mail Confirmation
