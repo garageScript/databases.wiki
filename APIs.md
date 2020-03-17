@@ -164,6 +164,32 @@ Get all databases for the currently logged in user.
 }
 ```
 
+## POST `/databases/create`
+.
+### Request body
+```
+{
+  name: 'pg',
+  password: 'databas3',
+  type: 'postgres'
+}
+```
+### Response
+#### Success
+```
+{
+  status: 'success'
+}
+```
+#### Error
+```
+{
+  error: {
+    message: 'failed to create database'
+  }
+}
+```
+
 ## GET `/confirm`
 Check if email has been confirmed
 ### Response
