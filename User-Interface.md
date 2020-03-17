@@ -32,7 +32,7 @@
 1. Button to resend email confirmation
 
 
-## Database Directory Page
+## Databases
 
 * displays databases created by user
 
