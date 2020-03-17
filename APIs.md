@@ -122,6 +122,58 @@ base64 encoded JSON string
 }
 ```
 
+## DELETE `/databases/:id`
+Delete database
+### Request Body
+```
+base64 encoded JSON string
+{
+  databaseName: 'c0d3',
+  databaseType: 'postgres',
+}
+```
+### Response
+#### Success
+```
+{
+  status: 'success' 
+}
+```
+#### Error
+```
+{
+  error: {
+    message: 'database failed to delete'
+  }
+}
+```
+
+## PATCH `/databases/:id`
+Edit database info
+### Request Body
+```
+base64 encoded JSON string
+{
+  databaseName: 'c0d3',
+  databaseType: 'postgres',
+}
+```
+### Response
+#### Success
+```
+{
+  status: 'success' 
+}
+```
+#### Error
+```
+{
+  error: {
+    message: 'database failed to delete'
+  }
+}
+```
+
 ## GET `/databases`
 Get all databases for the currently logged in user.
 ### Response
