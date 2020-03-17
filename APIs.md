@@ -182,7 +182,7 @@ Check if email has been confirmed
 }
 ```
 
-## POST `/resend`
+## POST `/confirm`
 Resend if email has expired or not been sent
 ### Request body
 ```
