@@ -58,5 +58,3 @@
 * Set Button
  1. Takes the password input
  2. Post request to database and sets the password
-
-## E-Mail Confirmation
