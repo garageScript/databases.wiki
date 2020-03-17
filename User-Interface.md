@@ -35,6 +35,9 @@
 ## Sign Up Confirmation Page
 1. Button to resend email confirmation
 
+## Email confirmation
+* Confirm Email button
+1. Links to login page, sets confirmation to true to user login
 
 ## Databases
 
