@@ -2,9 +2,9 @@
 
 ## Landing Page
 * Sign Up Button
-1. GET /signup
+1. Renders sign up page
 * Login Button
-1. GET /login
+1. Renders login page
 
 ## Login Page
 
