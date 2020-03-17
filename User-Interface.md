@@ -32,7 +32,7 @@
  4. if UN doesn't exist, post UN and pw in db, render Sign UP Confirmation page
 
 
-** Sign Up Confirmation Page
+## Sign Up Confirmation Page
 1. Button to resend email confirmation
 
 
