@@ -1,5 +1,7 @@
 ![image](https://user-images.githubusercontent.com/34151463/76809581-87478780-67a8-11ea-9044-e08ed983a876.png)
 
+## Landing Page
+
 ## Login Page
 
 * Has a Username Input and Password Input
