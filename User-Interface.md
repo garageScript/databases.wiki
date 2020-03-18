@@ -1,4 +1,4 @@
-![Mockup_UI_edited_2](https://user-images.githubusercontent.com/61715204/77018024-7329a300-69bf-11ea-93ca-53a4426ab9f6.jpg)
+![Mockup_UI_edited_2](https://user-images.githubusercontent.com/61715204/77018148-d0bdef80-69bf-11ea-8939-e3b1ab43470b.jpg)
 
 ## Landing Page
 * Sign Up Button
