@@ -8,7 +8,7 @@ Node-postgres [click here](https://node-postgres.com/) is used to perform the qu
 
 ![sessionId](https://user-images.githubusercontent.com/29881336/76664253-e905b880-6540-11ea-9afb-e62ba673253f.PNG)
 
-The user table contains the `id`, `username`, `email`, `databaseId`, `sessionId` and `emailToken` of the user. when a user is created the databaseId and email token empty until email is confirmed and databaseId will also remain null until a database is created. A sessionId will be stored to deal with auth.
+The User table contains the `id`, `username`, `email`, `databaseId`, `emailToken`, `databaseTypeId`, `emailConfirmed`, `passwordSet` of the user. when a user is created the databaseId and email token empty until email is confirmed and databaseId will also remain null until a database is created. The `databaseId` and databaseTypeId are foreign keys. 
 
 ### Database
 ![database3](https://user-images.githubusercontent.com/29881336/76583322-22cdb500-6496-11ea-9cda-eda9d60e7628.PNG)
