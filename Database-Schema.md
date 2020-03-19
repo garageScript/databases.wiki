@@ -6,7 +6,7 @@ Node-postgres [click here](https://node-postgres.com/) is used to perform the qu
 ### User 
 ![database1](https://user-images.githubusercontent.com/29881336/76583314-1f3a2e00-6496-11ea-8f74-5ae853137617.PNG)
 
-The User table contains the `id`, `username`, `email`, `databaseId`, `emailToken`, `databaseTypeId`, `emailConfirmed`, `passwordSet` of the user. when a user is created the databaseId and emailToken remains empty until email is confirmed and databaseId will also remain null until a database is created. EmailConfirmed and passwordSet will be false initially. The `databaseId` and databaseTypeId are foreign keys. 
+The User table contains the `id`, `username`, `email`, `databaseId`, `emailToken`, `databaseTypeId`, `emailConfirmed`, `passwordSet` of the user. when a user is created the databaseId and emailToken remains empty until email is confirmed and databaseId will also remain null until a database is created. EmailConfirmed and passwordSet will be false initially. The `databaseId` and databaseTypeId are foreign keys for the Database and Database Type tables.
 
 ### Database
 ![database3](https://user-images.githubusercontent.com/29881336/76583322-22cdb500-6496-11ea-9cda-eda9d60e7628.PNG)
