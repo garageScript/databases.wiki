@@ -2,20 +2,20 @@
 
 ## Landing Page
 * Sign Up Button
-  1. Renders sign up page
+ 1. Renders sign up page
 * Login Button
-  1. Renders login page
+ 1. Renders login page
 
 ## Login Page
 
 * Has a Username Input and Password Input
 
 * Login Button
-  1. Authentication and Authorization Middleware, take username Input and Password Input, get the user and user access level from session, and check against the user and user access level from a database on the server
-  2. Login endpoint. Use post request and pass in the data in the post form. Check the incoming user and password against the user and password stored in a database on there server
+ 1. Authentication and Authorization Middleware, take username Input and Password Input, get the user and user access level from session, and check against the user and user access level from a database on the server
+ 2. Login endpoint. Use post request and pass in the data in the post form. Check the incoming user and password against the user and password stored in a database on there server
 
 * Sign Up Button
-  1. renders sign up page
+ 1. renders sign up page
 
 
 ## Sign Up Page
@@ -24,7 +24,7 @@
  1. use lodash for timing to check username length requirements
 
 * Has Password Input
-1. use lodash for timing to check password requirements
+ 1. use lodash for timing to check password requirements
 
 * Sign Up Button
  1. Takes UN and PW input
@@ -34,15 +34,16 @@
 
 
 ## Sign Up Confirmation Page
-1. Button to resend email confirmation
+* Button to resend email confirmation
 
 ## Email confirmation
 * Confirm Email button
-1. Links to login page, sets confirmation to true to user login
+ 1. Links to login page, sets confirmation to true to user login
 
 ## Databases
 
 * displays databases created by user
+
 * input form to create database
 
 * Logout Button
@@ -55,7 +56,9 @@
 
 
 ## Database Setup
+
 * input password
+
 * Set Button
  1. Takes the password input
  2. Post request to database and sets the password
