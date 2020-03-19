@@ -1,17 +1,22 @@
 ![Mockup_UI_edited_2](https://user-images.githubusercontent.com/61715204/77018280-49bd4700-69c0-11ea-82fc-966dabd4379f.jpg)
 
 ## Landing Page
-* Sign Up Button
- 1. Renders sign up page
+
 * Login Button
  1. Renders login page
 
+* Sign Up Button
+ 1. Renders sign up page
+
+
 ## Login Page
 
-* Has a Username Input and Password Input
+* Username Input
 
-* Login Button
- 1. Authentication and Authorization Middleware, take username Input and Password Input, get the user and user access level from session, and check against the user and user access level from a database on the server
+* Password Input
+
+* Submit Button
+ 1. Authentication and Authorization Middleware, take Username Input and Password Input, get the user and user access level from session, and check against the user and user access level from a database on the server
  2. Login endpoint. Use post request and pass in the data in the post form. Check the incoming user and password against the user and password stored in a database on there server
 
 * Sign Up Button
@@ -20,39 +25,39 @@
 
 ## Sign Up Page
 
-* Has a username input
+* E-mail input
+
+* Username input
  1. use lodash for timing to check username length requirements
 
-* Has Password Input
+* Password Input
  1. use lodash for timing to check password requirements
 
-* Sign Up Button
- 1. Takes UN and PW input
+* Submit Button
+ 1. Takes Username and Password input
  2. Sends post request to db, checks if UN exists in db
- 3. if UN exists, alert user to enter new UN
- 4. if UN doesn't exist, post UN and pw in db, render Sign UP Confirmation page
+ 3. if Username exists, alert user to enter new Username
+ 4. if Username doesn't exist, post Username and Password in db, render E-mail Confirmation page
 
 
-## Sign Up Confirmation Page
-* Button to resend email confirmation
+## E-mail Confirmation Page
+* Resend Button
+ 1. Resends email confirmation
 
-## Email confirmation
+
+## Email Confirmation (Sent as a E-mail)
 * Confirm Email button
  1. Links to login page, sets confirmation to true to user login
 
+
 ## Databases
 
-* displays databases created by user
-
-* input form to create database
+* Displays list of databases
+ 1. Buttons to link to each databases
 
 * Logout Button
  1. Changes status of user to logged out
  2. renders login page
-
-* Create Button
- 1. takes input
- 2. POST request with input, to create new database
 
 
 ## Database Setup
