@@ -1,1 +1,10 @@
-Welcome to the databases wiki!
+# Sprint Updates
+Mondays at 2pm PST at on [Google Hangouts](https://hangouts.google.com/call/J-jfy9otHgnSPBlvg1S6AEEE)
+Sprint names are named after planets, from smallest to largest.
+
+# [Mercury](https://en.wikipedia.org/wiki/Mercury_(planet)) - Mar 23, 2020
+
+# [Pluto](https://en.wikipedia.org/wiki/Pluto) - Mar 16, 2020
+## Goals
+* Finish UI, Database, API design, and Technology specs
+* Project Kickoff! Updates will be on this WIKI Page
