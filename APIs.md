@@ -48,7 +48,7 @@ base64 encoded JSON string
 ```
 {
   error: {
-    message: 'Username is too short'
+    message: 'Failed to login'
   }
 }
 ```
