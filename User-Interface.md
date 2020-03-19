@@ -2,19 +2,20 @@
 
 ## Landing Page
 * Sign Up Button
-1. Renders sign up page
+  1. Renders sign up page
 * Login Button
-1. Renders login page
+  1. Renders login page
 
 ## Login Page
 
 * Has a Username Input and Password Input
 
 * Login Button
- 1. Authentication and Authorization Middleware, take username Input and Password Input, get the user and user access level from session, and check against the user and user access level from a database on the server
-2. Login endpoint. Use post request and pass in the data in the post form. Check the incoming user and password against the user and password stored in a database on there server
+  1. Authentication and Authorization Middleware, take username Input and Password Input, get the user and user access level from session, and check against the user and user access level from a database on the server
+  2. Login endpoint. Use post request and pass in the data in the post form. Check the incoming user and password against the user and password stored in a database on there server
+
 * Sign Up Button
- 1. renders sign up page
+  1. renders sign up page
 
 
 ## Sign Up Page
