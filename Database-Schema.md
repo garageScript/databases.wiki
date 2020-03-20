@@ -13,7 +13,7 @@ The User table contains the `id` (primary key), `username`, `email`, `databaseId
 
 The database contains a `name`and the `password` to get access to that database. A user will have to create a password and name for their database once they're signed up. 
 
-### Type
+### Database Type
 ![database2](https://user-images.githubusercontent.com/29881336/76583317-2103f180-6496-11ea-9c09-8cf95e4b6ef6.PNG)
 
 Database type will be linked with the user table and will help us prevent duplicates. The database type table will only require a `name` and unique id (primary key).
