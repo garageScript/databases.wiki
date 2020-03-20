@@ -4,7 +4,8 @@ Node-postgres [click here](https://node-postgres.com/) to setup and perform quer
 
 ## Postgres Tables
 ### User 
-![database1](https://user-images.githubusercontent.com/29881336/76583314-1f3a2e00-6496-11ea-8f74-5ae853137617.PNG)
+![1](https://user-images.githubusercontent.com/29881336/77126299-e1915400-6a05-11ea-894e-2bb73df5becd.PNG)
+![2](https://user-images.githubusercontent.com/29881336/77126313-ece47f80-6a05-11ea-8604-9ca6c7a666f1.PNG)
 
 The User table contains the `id` (primary key), `username`, `email`, `databaseId`, `emailToken`, `databaseTypeId`, `emailConfirmed`, `passwordSet` of the user. when a user is created the `databaseId` and `emailToken` remains empty until `email` is confirmed and `databaseId` will also remain null until a database is created. The `emailConfirmed` and `passwordSet` will be false initially. The `databaseId` (foreign key) and `databaseTypeId` (foreign key) are foreign keys for the Database and Database Type tables.
 
