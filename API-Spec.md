@@ -102,8 +102,7 @@ Create a database for the currently logged in user
 ```
 base64 encoded JSON string
 {
-  databaseName: 'c0d3',
-  databaseType: 'postgres',
+  name: 'postgres'
 }
 ```
 ### Response
@@ -118,58 +117,6 @@ base64 encoded JSON string
 {
   error: {
     message: 'failed to create database'
-  }
-}
-```
-
-## DELETE `/databases/:id`
-Delete database
-### Request Body
-```
-base64 encoded JSON string
-{
-  databaseName: 'c0d3',
-  databaseType: 'postgres',
-}
-```
-### Response
-#### Success
-```
-{
-  status: 'success' 
-}
-```
-#### Error
-```
-{
-  error: {
-    message: 'database failed to delete'
-  }
-}
-```
-
-## PATCH `/databases/:id`
-Edit database info
-### Request Body
-```
-base64 encoded JSON string
-{
-  databaseName: 'c0d3',
-  databaseType: 'postgres',
-}
-```
-### Response
-#### Success
-```
-{
-  status: 'success' 
-}
-```
-#### Error
-```
-{
-  error: {
-    message: 'database failed to delete'
   }
 }
 ```
@@ -196,6 +143,7 @@ Get all databases for the currently logged in user.
 .
 ### Request body
 ```
+base64 encoded JSON string
 {
   password: 'c0d3r'
 }
@@ -237,8 +185,11 @@ Check if email has been confirmed
 ## POST `/confirm`
 Resend if email has expired or not been sent
 ### Request body
+base64 encoded JSON string
 ```
+{
   email: 'jacobjo@gmail.com'
+}
 ```
 ### Response
 #### Success
