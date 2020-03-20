@@ -11,7 +11,7 @@ The User table contains the `id` (primary key), `username`, `email`, `databaseId
 ### Database
 ![database3](https://user-images.githubusercontent.com/29881336/76583322-22cdb500-6496-11ea-9cda-eda9d60e7628.PNG)
 
-The Database will create a unique `id` (primary key). A database requires a `password` to create and get access to a database. A user will have to create a `password` for their database once they're signed up and login. The `password` will be used to when running the server for that specific database. 
+The Database will create a unique `id` (primary key). A database requires a `password` to create and get access to a database. A user will have to create a `password` for their database once they're signed up and login. The `password` will be used to when running the server for that specific database. The `databaseId` in User table is the `id` here. 
 
 ### Database Type
 ![database2](https://user-images.githubusercontent.com/29881336/76583317-2103f180-6496-11ea-9c09-8cf95e4b6ef6.PNG)
