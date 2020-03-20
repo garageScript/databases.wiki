@@ -6,12 +6,12 @@ Node-postgres [click here](https://node-postgres.com/) to setup and perform quer
 ### User 
 ![database1](https://user-images.githubusercontent.com/29881336/76583314-1f3a2e00-6496-11ea-8f74-5ae853137617.PNG)
 
-The User table contains the `id` (primary key), `username`, `email`, `databaseId`, `emailToken`, `databaseTypeId`, `emailConfirmed`, `passwordSet` of the user. when a user is created the `databaseId` and `emailToken` remains empty until `email` is confirmed and `databaseId` will also remain null until a database is created. The `emailConfirmed` and `passwordSet` will be false initially. The `databaseId` and `databaseTypeId` are foreign keys for the Database and Database Type tables.
+The User table contains the `id` (primary key), `username`, `email`, `databaseId`, `emailToken`, `databaseTypeId`, `emailConfirmed`, `passwordSet` of the user. when a user is created the `databaseId` and `emailToken` remains empty until `email` is confirmed and `databaseId` will also remain null until a database is created. The `emailConfirmed` and `passwordSet` will be false initially. The `databaseId` (foreign key) and `databaseTypeId` (foreign key) are foreign keys for the Database and Database Type tables.
 
 ### Database
 ![database3](https://user-images.githubusercontent.com/29881336/76583322-22cdb500-6496-11ea-9cda-eda9d60e7628.PNG)
 
-A database requires a `password` to create and get access to a database. A user will have to create a `password` for their database once they're signed up and login. The `password` will be used to when running the server for that specific database.
+The Database will create a unique `id` (primary key). A database requires a `password` to create and get access to a database. A user will have to create a `password` for their database once they're signed up and login. The `password` will be used to when running the server for that specific database. 
 
 ### Database Type
 ![database2](https://user-images.githubusercontent.com/29881336/76583317-2103f180-6496-11ea-9c09-8cf95e4b6ef6.PNG)
