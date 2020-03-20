@@ -11,7 +11,8 @@ The User table contains the `id` (primary key), `username`, `email`, `databaseId
 ### Database
 ![database3](https://user-images.githubusercontent.com/29881336/76583322-22cdb500-6496-11ea-9cda-eda9d60e7628.PNG)
 
-The database contains a `name`and the `password` to get access to that database. A user will have to create a password and name for their database once they're signed up. 
+The database contains a `password` to get access to that database. A user will have to create a password 
+for their database once they're signed up and login. 
 
 ### Database Type
 ![database2](https://user-images.githubusercontent.com/29881336/76583317-2103f180-6496-11ea-9c09-8cf95e4b6ef6.PNG)
