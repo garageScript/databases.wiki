@@ -16,4 +16,4 @@ The Database will create a unique `id` (primary key). A database requires a `pas
 ### Database Type
 ![database2](https://user-images.githubusercontent.com/29881336/76583317-2103f180-6496-11ea-9c09-8cf95e4b6ef6.PNG)
 
-Database type will be linked with the User table and will help us prevent duplicates. The database type table will only require a `name` and unique id (primary key).
+Database type will be linked with the User table and will help us prevent duplicates. The database type table will only require a `name` and unique id (primary key). The `databaseTypeId` in User table is the `id` here. 
