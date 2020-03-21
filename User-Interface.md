@@ -16,7 +16,7 @@
 * Password Input
 
 * Submit Button
- 1. A post request to login endpoint will authenticate username and password.
+ 1. A post request sent to login endpoint will authenticate username and password.
 
 * Sign Up Button
  1. renders sign up page
@@ -31,18 +31,17 @@
 * Password Input
 
  1. Once all three inputs are populated, send a request to validation endpoint to make sure
-    inputs meet the requirements and we have no duplicates. 
- 2. Using a library lodash to check when a user stops typing to send the request.
+    inputs meet the requirements and we have no duplicates and display prompt of either
+    passing or failing. 
+ 2. A debounce function will determines when a user stops typing and a request will be
+    sent at that point.
 
 * Submit Button
- 2. Sends post request to db, checks if UN exists in db
- 3. if Username exists, alert user to enter new Username
- 4. if Username doesn't exist, post Username and Password in db, render E-mail Confirmation page
-
+ 1. Sends a post request to signup endpoint to create user
 
 ## E-mail Confirmation Page
 * Resend Button
- 1. Resends email confirmation
+ 1. Sends a post request to confirm endpoint
 
 
 ## Email Confirmation (Sent as a E-mail)
