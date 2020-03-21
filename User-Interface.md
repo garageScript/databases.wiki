@@ -30,10 +30,11 @@
 
 * Password Input
 
+# Validation
  1. Once all three inputs are populated, send a request to validation endpoint to make sure
     inputs meet the requirements and we have no duplicates and display prompt of either
     passing or failing. 
- 2. A debounce function will determines when a user stops typing and a request will be
+ 2. A debounce function will determine when a user stops typing and a request will be
     sent at that point.
 
 * Submit Button
@@ -41,28 +42,29 @@
 
 ## E-mail Confirmation Page
 * Resend Button
- 1. Sends a post request to confirm endpoint
+ 1. Sends a post request to confirm endpoint to check if email is confirmed
 
 
-## Email Confirmation (Sent as a E-mail)
-* Confirm Email button
- 1. Links to login page, sets confirmation to true to user login
+## Email Confirmation 
+* Confirm Email link
+ 1. Will take send the user to the database setup page
 
 
 ## Databases
 
 * Displays list of databases
- 1. Buttons to link to each databases
+ 1. The create button at the top once clicked will create database but first
+    a user must select a database type. 
 
 * Logout Button
- 1. Changes status of user to logged out
+ 1. Sends a get request to logout endpoint
  2. renders login page
 
 
 ## Database Setup
 
 * input password
+ 2. The password is used to create a database
 
 * Set Button
- 1. Takes the password input
- 2. Post request to database and sets the password
+ 1. Sends a request to database setup endpoint 
