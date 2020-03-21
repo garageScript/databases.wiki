@@ -16,8 +16,7 @@
 * Password Input
 
 * Submit Button
- 1. Authentication and Authorization Middleware, take Username Input and Password Input, get the user and user access level from session, and check against the user and user access level from a database on the server
- 2. Login endpoint. Use post request and pass in the data in the post form. Check the incoming user and password against the user and password stored in a database on there server
+ 1. A post request to login endpoint will authenticate username and password.
 
 * Sign Up Button
  1. renders sign up page
@@ -28,13 +27,14 @@
 * E-mail input
 
 * Username input
- 1. use lodash for timing to check username length requirements
 
 * Password Input
- 1. use lodash for timing to check password requirements
+
+ 1. Once all three inputs are populated, send a request to validation endpoint to make sure
+    inputs meet the requirements and we have no duplicates. 
+ 2. Using a library lodash to check when a user stops typing to send the request.
 
 * Submit Button
- 1. Takes Username and Password input
  2. Sends post request to db, checks if UN exists in db
  3. if Username exists, alert user to enter new Username
  4. if Username doesn't exist, post Username and Password in db, render E-mail Confirmation page
