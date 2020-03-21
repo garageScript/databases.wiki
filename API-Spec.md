@@ -185,8 +185,8 @@ Check if email has been confirmed
 ## POST `/confirm`
 Resend if email has expired or not been sent
 ### Request body
-base64 encoded JSON string
 ```
+base64 encoded JSON string
 {
   email: 'jacobjo@gmail.com'
 }
