@@ -1,4 +1,4 @@
-![Mockup_UI_edited_3_3](https://user-images.githubusercontent.com/61715204/77240443-192c1600-6c29-11ea-8798-ad37b142bd32.jpg)
+![Mockup_UI_edited_3_4](https://user-images.githubusercontent.com/61715204/77240784-4da1d100-6c2d-11ea-8905-53761a20c101.jpg)
 
 
 ## Landing Page
