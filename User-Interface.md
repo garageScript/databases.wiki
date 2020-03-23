@@ -53,9 +53,9 @@
 
 ## Databases
 
-* Displays list of databases
+* Displays list of existing databases
 * Displays selection box to create new Databases
-* Create button is clicked, list of databases updates with new database. 
+* Displays list of databases with new database created. 
 
  1. Select Databases, click create button to create new database.
  2. Display new databases at the bottom of the database list.
