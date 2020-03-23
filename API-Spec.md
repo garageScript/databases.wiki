@@ -103,6 +103,7 @@ Create a database for the currently logged in user
 ```
 base64 encoded JSON string
 {
+  
   name: 'postgres'
 }
 ```
@@ -161,24 +162,6 @@ base64 encoded JSON string
 {
   error: {
     message: 'database setup failed'
-  }
-}
-```
-
-## GET `/confirm`
-Check if email has been confirmed
-### Response
-#### Success
-```
-{
-  status: 'success'
-}
-```
-#### Error
-```
-{
-  error: {
-    message: 'email was not confirmed'
   }
 }
 ```
