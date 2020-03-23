@@ -58,6 +58,7 @@ base64 encoded JSON string
 ```
 base64 encoded JSON string
 {
+  email: 'email',
   username: 'username',
   password: 'password'
 }
