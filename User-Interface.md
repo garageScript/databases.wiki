@@ -46,7 +46,7 @@
  1. Sends a post request to confirm endpoint to check if email is confirmed
 
 
-## Email Confirmation 
+## Confirmation Email
 * Confirm Email button
  1. Will send the user to the database setup page
 
