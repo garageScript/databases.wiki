@@ -4,8 +4,13 @@ Node-postgres [click here](https://node-postgres.com/) to setup and perform quer
 
 ## Postgres Tables
 ### User 
-![1](https://user-images.githubusercontent.com/29881336/77126647-15b94480-6a07-11ea-92f0-25f4d6c4a741.PNG)
-![2](https://user-images.githubusercontent.com/29881336/77126649-17830800-6a07-11ea-9dc0-44144e84d342.PNG)
+password will be encrypted with bcrypt
+| id | username | password | dbpassword | email | email_confirmation | password_reset | databases (array?) |
+| -- | -- | -- | -- | -- | -- | -- | -- |
+| 1 | alopez | ##(COEAUO | mywonderful | alopez@wonder.net | raoheuroacheu4 | (empty) | mongodb,postgres |
+| 1 | alopez | ##(COEAUO | mywonderful | alopez@wonder.net | (empty) | (empty) | mongodb |
+| 1 | alopez | ##(COEAUO | mywonderful | alopez@wonder.net | (empty) | (empty) | neo4j |
+| 1 | alopez | ##(COEAUO | mywonderful | alopez@wonder.net | (empty) | (empty) | mongodb, neo4j, postgres |
 
 The User table contains the `id` (primary key), `username`, `email`, `databaseId`, `emailToken`, `databaseTypeId`, `emailConfirmed`, `passwordSet` of the user. when a user is created the `databaseId` and `emailToken` remains empty until `email` is confirmed and `databaseId` will also remain null until a database is created. The `emailConfirmed` and `passwordSet` will be false initially. The `databaseId` (foreign key) and `databaseTypeId` (foreign key) are foreign keys for the Database and Database Type tables.
 
