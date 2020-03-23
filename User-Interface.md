@@ -39,7 +39,7 @@
     sent at that point.
 
 * Submit Button
- 1. Sends a post request to signup endpoint to create user
+ 1. Sends a post request to signup endpoint to create user, sends e-mail confirmation, renders e-mail confirmation page.
 
 ## E-mail Confirmation Page
 * Resend Button
