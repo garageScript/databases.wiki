@@ -54,8 +54,11 @@
 ## Databases
 
 * Displays list of databases
- 1. The create button at the top once clicked will create database but first
-    a user must select a database type. 
+* Displays selection box to create new Databases
+* Displays new databases on the bottom of the list after create new button is clicked.
+
+ 1. Select Databases, click create new button to create new database.
+ 2. Display new databases at the bottom of the database list.
 
 * Logout Button
  1. Sends a get request to logout endpoint
