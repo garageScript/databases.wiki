@@ -1,7 +1,43 @@
 ![Mockup_UI_edited_3_4](https://user-images.githubusercontent.com/61715204/77240784-4da1d100-6c2d-11ea-8905-53761a20c101.jpg)
 
 
-## Landing Page
+# Pages
+* Forget password feature is unplanned. During development, please don't forget your credentials!
+
+## Landing
+Really simple and straightforward landing page view.
+
+## Sign Up Page
+### User Inputs
+We decided to opt out of putting a `confirm password` input box.
+* E-mail input
+* Username input
+* Password input
+
+### User Interactions
+#### Login Button
+Takes user to Login page.
+#### Signup Button 
+Trigger validations on backend
+  * Username validations
+    * Must have valid characters (alpha numberic characters only)
+    * must be >= 1 character
+    * Must not exist in the DB
+  * Email validation -> TODO: delete unconfirmed accounts.
+    * Must be a valid email
+    * Must not exist in the DB
+  * Password validation
+    * greater than 8 characters
+If validation succeeds, takes the user to the Confirm Email Page.
+
+
+
+
+## / - Root page
+Checks the login status, displays 2 options
+1. (LoggedIn) Shows Database Page
+2. 
+
 
 * Login Button
  1. Renders login page
@@ -27,14 +63,6 @@
  1. renders sign up page
 
 
-## Sign Up Page
-
-* E-mail input
-
-* Username input
-
-* Login Button
-  1. Renders Login page.
 
 * Password Input
   ### Validation
