@@ -31,7 +31,7 @@
 
 * Password Input
 
-# Validation
+### Validation
  1. Once all three inputs are populated, send a request to validation endpoint to make sure
     inputs meet the requirements and we have no duplicates and display prompt of either
     passing or failing. 
