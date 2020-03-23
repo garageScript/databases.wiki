@@ -8,6 +8,8 @@
 Really simple and straightforward landing page view.
 
 ## Sign Up Page
+Decisions
+* Keeping it simple, validation is only done once when users submit. May upgrade to input validations as users type later.
 ### User Inputs
 We decided to opt out of putting a `confirm password` input box.
 * E-mail input
@@ -28,84 +30,49 @@ Trigger validations on backend
     * Must not exist in the DB
   * Password validation
     * greater than 8 characters
-If validation succeeds, takes the user to the Confirm Email Page.
+Sends a POST request to server which responds with:
+* Error - Display the errors on signup page
+* Success - takes the user to the Confirm Email Page.
 
+## Email Confirmation Page
+Renders a reminder for users to confirm their email.
+* Logout
+### User Interactions
+Resend email -> Results in `Your email has been sent message`.
 
+## (External Page) Email Confirmation
+Button / link for users to confirm their email.
 
+## Database Setup Page
+A place for user to specify the database password they want to setup their database password. This password is not encrypted because our system needs to know about it in order to create the database.
+Tradeoffs
+* V1 - Will not be providing an option to allow users to change their database password.
+* Logout
 
-## / - Root page
-Checks the login status, displays 2 options
-1. (LoggedIn) Shows Database Page
-2. 
-
-
-* Login Button
- 1. Renders login page
-
-* Sign Up Button
- 1. Renders sign up page
-
+### User Interactions
+Input password - Greater than 8 characters
+Takes users to Database Page
 
 ## Login Page
-
 * Username Input
-
 * Password Input
 
-* Submit Button
+### User Interaction
+* Signup button -> Takes the user to signup page.
+* Login Button -> sends a POST request to server which responds with:
+  * Error - Display the errors on login page
+  * Success - Look at login validations below.
+
+### Login Validations
  1. Checks if e-mail confirmed
- 2. If e-mail is not confirmed, send them e-mail confirmation, render confirmation e-mail page.
- 3. If e-mail is confirmed, send user to database setup page.
- 4. If e-mail is confirmed and database password set, send user to databases page.
-
-
-* Sign Up Button
- 1. renders sign up page
-
-
-
-* Password Input
-  ### Validation
- 1. Once all three inputs are populated, send a request to validation endpoint to make sure
-    inputs meet the requirements and we have no duplicates and display prompt of either
-    passing or failing. 
- 2. A debounce function will determine when a user stops typing and a request will be
-    sent at that point.
-
-* Submit Button
- 1. Sends a post request with inputs email, username, password to the signup endpoint and creates user.
- 2. Sends user confirmation e-mail.
- 3. Renders e-mail confirmation page.
-
-## E-mail Confirmation Page
-* Resend Button
- 1. Sends a post request to confirm endpoint to check if email is confirmed
-
-
-## Confirmation Email
-* Confirm Email button
- 1. Will send the user to the database setup page
-
+    * If e-mail is not confirmed, render confirm e-mail page.
+ 3. Checks if database password has been set
+    * If database password has not been set, send user to database setup page.
+ 4. If the above 2 validations pass, send user to database page.
 
 ## Databases
-
-* Displays list of existing databases
-* Displays selection box to create new Databases
-* Displays list of databases with new database created. 
-
- 1. Select Database, click create button to create new database.
- 2. Display new databases at the bottom of the database list.
-
+* Displays list of database cards
+  * If database has been created, show credentials button
+  * Show `Create Database` button.
 * Logout Button
  1. Sends a get request to logout endpoint
- 2. renders login page
-
-
-## Database Setup
-
-* input password
- 1. The password is set and used to gain access to the databases page, where one can create new databases
-
-* Set Button
- 1. Sends a request to database setup endpoint
- 2. Renders Databases page
