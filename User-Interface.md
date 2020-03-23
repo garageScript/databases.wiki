@@ -47,8 +47,8 @@
 
 
 ## Email Confirmation 
-* Confirm Email link
- 1. Will take send the user to the database setup page
+* Confirm Email button
+ 1. Will send the user to the database setup page
 
 
 ## Databases
