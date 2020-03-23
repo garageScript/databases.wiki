@@ -77,4 +77,4 @@
  1. The password is set and used to gain access to the databases page, where one can create new databases
 
 * Set Button
- 1. Sends a request to database setup endpoint 
+ 1. Sends a request to database setup endpoint and renders Databases page
