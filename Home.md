@@ -6,8 +6,14 @@ To familiarize yourself, start with the [User Interface](https://github.com/gara
 Mondays at 2pm PST at on [Google Hangouts](https://hangouts.google.com/call/J-jfy9otHgnSPBlvg1S6AEEE)
 Sprint names are named after planets, from smallest to largest.
 
+# [Mars](https://en.wikipedia.org/wiki/Mars) - Mar 30, 2020
+*Goal* Technology specs, setup up repo with
+* Code coverage
+* Integration / functional tests
+* some routes / apis
+
 # [Mercury](https://en.wikipedia.org/wiki/Mercury_(planet)) - Mar 23, 2020
-**Goals!** Finish UI, Database, API design, and Technology specs
+* Finished UI, Database, API design
 
 # [Pluto](https://en.wikipedia.org/wiki/Pluto) - Mar 16, 2020
 * Project Kickoff! Updates will be on this WIKI Page
