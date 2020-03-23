@@ -57,7 +57,7 @@
 * Displays selection box to create new Databases
 * Displays list of databases with new database created. 
 
- 1. Select Databases, click create button to create new database.
+ 1. Select Database, click create button to create new database.
  2. Display new databases at the bottom of the database list.
 
 * Logout Button
