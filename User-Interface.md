@@ -17,7 +17,11 @@
 * Password Input
 
 * Submit Button
- 1. A post request sent to login endpoint will authenticate username and password.
+ 1. Checks if e-mail confirmed
+ 2. If e-mail is not confirmed, send them e-mail confirmation, render confirmation e-mail page.
+ 3. If e-mail is confirmed, send user to database setup page.
+ 4. If e-mail is confirmed and database password set, send user to databases page.
+
 
 * Sign Up Button
  1. renders sign up page
