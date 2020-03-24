@@ -14,3 +14,5 @@ This page shows the technology stack that our app uses
 * [REST] - https://developer.mozilla.org/en-US/docs/Glossary/REST
 * [Jest] - https://jestjs.io/docs/en/getting-started
 * [cypress] - https://www.cypress.io/
+* [mongoDB] - https://www.mongodb.com/
+* [Neo4J] - https://neo4j.com/
