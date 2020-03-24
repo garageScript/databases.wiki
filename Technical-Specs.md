@@ -3,5 +3,10 @@ This page shows the technology stack that our app uses
 
 * [Passport] - http://www.passportjs.org/docs/username-password/
 * [express-validator] - https://express-validator.github.io/docs/index.html
+* [expressJS] - https://expressjs.com/
 * [node-postres] - https://node-postgres.com/api/client
 * [Postgres] - https://www.postgresql.org/docs/12/index.html
+* [NodeJS] - https://nodejs.org/en/
+* [Javascript] - https://developer.mozilla.org/en-US/docs/Web/JavaScript
+* [HTML] - https://developer.mozilla.org/en-US/docs/Glossary/HTML
+* [CSS] - https://developer.mozilla.org/en-US/docs/Web/CSS
