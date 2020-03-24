@@ -12,3 +12,4 @@ This page shows the technology stack that our app uses
 * [CSS] - https://developer.mozilla.org/en-US/docs/Web/CSS
 * [Bootstrap] - https://getbootstrap.com/
 * [REST] - https://developer.mozilla.org/en-US/docs/Glossary/REST
+* [Jest] - https://jestjs.io/docs/en/getting-started
