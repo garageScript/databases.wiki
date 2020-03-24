@@ -62,7 +62,7 @@ User Interactions
 Page for user to login.
 
 User Interaction
-* Username Input
+* Email Input
 * Password Input
 * Signup button - Takes the user to signup page.
 * Login Button - sends a POST request to server which responds with:
