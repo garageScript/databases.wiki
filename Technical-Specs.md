@@ -13,3 +13,4 @@ This page shows the technology stack that our app uses
 * [Bootstrap] - https://getbootstrap.com/
 * [REST] - https://developer.mozilla.org/en-US/docs/Glossary/REST
 * [Jest] - https://jestjs.io/docs/en/getting-started
+* [cypress] - https://www.cypress.io/
