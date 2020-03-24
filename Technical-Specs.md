@@ -7,6 +7,7 @@ This page shows the technology stack that our app uses
 * [node-postres] - https://node-postgres.com/api/client
 * [Postgres] - https://www.postgresql.org/docs/12/index.html
 * [NodeJS] - https://nodejs.org/en/
+* [node-fetch] - https://www.npmjs.com/package/node-fetch
 * [Javascript] - https://developer.mozilla.org/en-US/docs/Web/JavaScript
 * [HTML] - https://developer.mozilla.org/en-US/docs/Glossary/HTML
 * [CSS] - https://developer.mozilla.org/en-US/docs/Web/CSS
