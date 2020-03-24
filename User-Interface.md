@@ -6,33 +6,35 @@
 
 ## Landing
 Really simple and straightforward landing page view.
+* Signup button -> Takes user to signup page
+* Login button -> Takes user to login page
 
-## Sign Up Page
+## Sign Up
 Decisions
 * Keeping it simple, validation is only done once when users submit. May upgrade to input validations as users type later.
-### User Inputs
-We decided to opt out of putting a `confirm password` input box.
+* We decided to opt out of putting a `confirm password` input box.
+* Validations done on the signup route.
+* TODO: delete unconfirmed accounts.
+
+User Interactions
 * E-mail input
 * Username input
 * Password input
+* Login Button - Takes user to Login page.
+* Signup Button - Sends a POST request to server which responds with:
+  * Error - Display the errors on signup page
+  * Success - takes the user to the Confirm Email Page.
 
-### User Interactions
-#### Login Button
-Takes user to Login page.
-#### Signup Button 
-Trigger validations on backend
+Validations
   * Username validations
     * Must have valid characters (alpha numberic characters only)
     * must be >= 1 character
     * Must not exist in the DB
-  * Email validation -> TODO: delete unconfirmed accounts.
+  * Email validation
     * Must be a valid email
     * Must not exist in the DB
   * Password validation
     * greater than 8 characters
-Sends a POST request to server which responds with:
-* Error - Display the errors on signup page
-* Success - takes the user to the Confirm Email Page.
 
 ## Email Confirmation Page
 Renders a reminder for users to confirm their email.
