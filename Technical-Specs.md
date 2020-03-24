@@ -11,3 +11,4 @@ This page shows the technology stack that our app uses
 * [HTML] - https://developer.mozilla.org/en-US/docs/Glossary/HTML
 * [CSS] - https://developer.mozilla.org/en-US/docs/Web/CSS
 * [Bootstrap] - https://getbootstrap.com/
+* [REST] - https://developer.mozilla.org/en-US/docs/Glossary/REST
