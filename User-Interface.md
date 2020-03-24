@@ -36,36 +36,40 @@ Validations
   * Password validation
     * greater than 8 characters
 
-## Email Confirmation Page
+## Confirm Email
 Renders a reminder for users to confirm their email.
+
+User Interactions
 * Logout
-### User Interactions
-Resend email -> Results in `Your email has been sent message`.
+* Resend Email - Results in `Your email has been sent message`. 
 
 ## (External Page) Email Confirmation
-Button / link for users to confirm their email.
+User Interactions
+* Button / link for users to confirm their email.
 
-## Database Setup Page
+## Database Setup
 A place for user to specify the database password they want to setup their database password. This password is not encrypted because our system needs to know about it in order to create the database.
+
 Tradeoffs
 * V1 - Will not be providing an option to allow users to change their database password.
+
+User Interactions
 * Logout
+* Input password - Greater than 8 characters
+* Submit - Takes users to Database Page
 
-### User Interactions
-Input password - Greater than 8 characters
-Takes users to Database Page
+## Login
+Page for user to login.
 
-## Login Page
+User Interaction
 * Username Input
 * Password Input
-
-### User Interaction
-* Signup button -> Takes the user to signup page.
-* Login Button -> sends a POST request to server which responds with:
+* Signup button - Takes the user to signup page.
+* Login Button - sends a POST request to server which responds with:
   * Error - Display the errors on login page
   * Success - Look at login validations below.
 
-### Login Validations
+Login Validations
  1. Checks if e-mail confirmed
     * If e-mail is not confirmed, render confirm e-mail page.
  3. Checks if database password has been set
