@@ -11,7 +11,7 @@ Node-postgres [click here](https://node-postgres.com/) to setup and perform quer
 | 3 | kimong | ##(COEAUO | mywonderful | alopez@wonder.net | (empty) | (empty) | neo4j |
 | 4 | song   | ##(COEAUO | mywonderful | alopez@wonder.net | (empty) | (empty) | mongodb, neo4j, postgres |
 
-Column Descriptions
+### Column Descriptions
 * `id`: Primary key
 * `username`: string > 1 characters
 * `password`: Encrypted and salted with bcrypt
