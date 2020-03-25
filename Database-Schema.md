@@ -4,7 +4,6 @@ Node-postgres [click here](https://node-postgres.com/) to setup and perform quer
 
 ## Postgres Tables
 ### User 
-password will be encrypted with bcrypt
 | id | username | password | dbpassword | email | email_confirmation | password_reset | databases (array?) |
 | -- | -- | -- | -- | -- | -- | -- | -- |
 | 1 | alopez | ##(COEAUO | mywonderful | alopez@wonder.net | raoheuroacheu4 | (empty) | mongodb,postgres |
@@ -12,4 +11,15 @@ password will be encrypted with bcrypt
 | 3 | kimong | ##(COEAUO | mywonderful | alopez@wonder.net | (empty) | (empty) | neo4j |
 | 4 | song   | ##(COEAUO | mywonderful | alopez@wonder.net | (empty) | (empty) | mongodb, neo4j, postgres |
 
-The User table contains the `id` (primary key), `username`, `password`, `dbpassword`, `email`, `email_confirmation`, `password_reset`, `databases (array?)` of the user. 
+Column Descriptions
+* `id`: Primary key
+* `username`: string > 1 characters
+* `password`: Encrypted and salted with bcrypt
+* `dbpassword`: Stored in plain text string
+* `email`: Stored in plain text string
+* `email_confirmation`: 
+* `password_reset`: token string encrypted by server secret. We encrypt it with user's email and expiration timestamp (24 hours) for security.
+* `databases`: comma separated string of the databases we support. To allow for unlimited growth, use TEXT data type. 
+
+Indexes - Create indexes on these columns to make lookups fast.
+* email: users are logging in with email
