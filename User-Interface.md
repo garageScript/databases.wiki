@@ -70,15 +70,12 @@ User Interaction
   * Success - Look at login validations below.
 
 Login Validations
- 1. Checks if e-mail confirmed
-    * If e-mail is not confirmed, render confirm e-mail page.
- 3. Checks if database password has been set
-    * If database password has not been set, send user to database setup page.
- 4. If the above 2 validations pass, send user to database page.
+ 1. If e-mail is not confirmed, render confirm e-mail page.
+ 3. If database password has not been set, send user to database setup page.
+ 4. Send user to database page.
 
 ## Databases
 * Displays list of database cards
   * If database has been created, show credentials button
   * Show `Create Database` button.
-* Logout Button
- 1. Sends a get request to logout endpoint
+* Logout Button - Sends a get request to logout endpoint
