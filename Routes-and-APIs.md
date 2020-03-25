@@ -27,14 +27,14 @@ Destroys user's session cookies
 
 APIs you need
 ## POST `/api/session`
-Login user
+Used by:
+* Login Page
 ### Request body
 passwords are base64 encoded so that if engineers are debugging something in production, they don't accidentally see each other's password.
 ```
 {
-  username: 'username',
-  password: 'base64 encoded password',
-  email: 'c0de@gmail.com'
+  email: 'c0de@gmail.com',
+  password: 'base64 encoded password'
 }
 ```
 ### Response
@@ -54,7 +54,9 @@ passwords are base64 encoded so that if engineers are debugging something in pro
 ```
 
 ## POST `/api/users`
-Used to create a user. When this is successful, it means a new user has been created.
+Used by
+* [Signup Page](https://github.com/garageScript/databases/wiki/User-Interface#sign-up)
+
 ### Request Body
 ```
 {
@@ -80,6 +82,9 @@ Used to create a user. When this is successful, it means a new user has been cre
 ```
 
 ## POST `/api/notification`
+Used by
+* [Confirm Email](https://github.com/garageScript/databases/wiki/User-Interface#confirm-email) - Resend Email
+
 ### Request Body
 ```
 {
@@ -106,6 +111,9 @@ Used to create a user. When this is successful, it means a new user has been cre
 ## PATCH `/api/users/:id`
 This updates the user with a database password for that user to use to create all databases.
 
+Used By
+* [Database Setup](https://github.com/garageScript/databases/wiki/User-Interface#database-setup)
+
 ### Request body
 ```
 {
@@ -130,6 +138,10 @@ This updates the user with a database password for that user to use to create al
 
 ## POST `/api/users/:id/databases`
 Create a database for the currently logged in user
+
+Used by:
+* [Databases](https://github.com/garageScript/databases/wiki/User-Interface#databases)
+
 ### Request Body
 ```
 base64 encoded JSON string
@@ -155,6 +167,10 @@ base64 encoded JSON string
 
 ## GET `/api/databases`
 Get all databases for the currently logged in user.
+
+Used by:
+* [Databases](https://github.com/garageScript/databases/wiki/User-Interface#databases)
+
 ### Response
 #### Success
 ```
