@@ -13,7 +13,9 @@ Sprint names are named after planets, from smallest to largest.
 * some routes / apis
 
 # [Mercury](https://en.wikipedia.org/wiki/Mercury_(planet)) - Mar 23, 2020
-* Finished UI, Database, API design
+* Finished [UX Spec](https://github.com/garageScript/databases/wiki/User-Interface)
+* Finished [API design](https://github.com/garageScript/databases/wiki/Routes-and-APIs)
+* Finished [Database Design](https://github.com/garageScript/databases/wiki/Database-Schema)
 
 # [Pluto](https://en.wikipedia.org/wiki/Pluto) - Mar 16, 2020
 * Project Kickoff! Updates will be on this WIKI Page
