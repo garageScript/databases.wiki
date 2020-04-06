@@ -6,14 +6,18 @@ To familiarize yourself, start with the [User Interface](https://github.com/gara
 Mondays at 2pm PST at on [Google Hangouts](https://hangouts.google.com/call/J-jfy9otHgnSPBlvg1S6AEEE)
 Sprint names are named after planets, from smallest to largest.
 
+# [VimScript](https://en.wikipedia.org/wiki/Vim_(text_editor)#Vim_script)
+*Goal* 
+* Complete modules
+* Start server
+
 # [UnrealScript](https://en.wikipedia.org/wiki/Unreal_Engine#UnrealScript) - April 6
-*Goal* Technology specs, setup up repo with
-* Code coverage
-* Integration / functional tests
-* some routes / apis
+* Code coverage - 100%
+* 1st PR Merged!
 
 # Typescript - March 30, 2020
 * 0 Merge. Sync / Discussion
+* [Technology specs doc](https://github.com/garageScript/databases/wiki/Technical-Specs)
 
 # Swift - Mar 23, 2020
 * Finished [UX Spec](https://github.com/garageScript/databases/wiki/User-Interface)
