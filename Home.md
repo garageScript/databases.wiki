@@ -6,7 +6,7 @@ To familiarize yourself, start with the [User Interface](https://github.com/gara
 Mondays at 2pm PST at on [Google Hangouts](https://hangouts.google.com/call/J-jfy9otHgnSPBlvg1S6AEEE)
 Sprint names are named after planets, from smallest to largest.
 
-# [VimScript](https://en.wikipedia.org/wiki/Vim_(text_editor)#Vim_script)
+# [VimScript](https://en.wikipedia.org/wiki/Vim_(text_editor)#Vim_script) - April 13
 *Goal* 
 * Complete modules
 * Start server
