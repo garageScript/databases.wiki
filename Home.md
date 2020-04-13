@@ -6,10 +6,11 @@ To familiarize yourself, start with the [User Interface](https://github.com/gara
 Mondays at 2pm PST at on [Google Hangouts](https://hangouts.google.com/call/J-jfy9otHgnSPBlvg1S6AEEE)
 Sprint names are named after planets, from smallest to largest.
 
-# [VimScript](https://en.wikipedia.org/wiki/Vim_(text_editor)#Vim_script) - April 13
-*Goal* 
+# [Wolfram Language](https://en.wikipedia.org/wiki/Wolfram_Language) - April 20
 * Complete modules
-* Start server
+
+# [VimScript](https://en.wikipedia.org/wiki/Vim_(text_editor)#Vim_script) - April 13
+* 1 PR merged - precommit and prepush hooks.
 
 # [UnrealScript](https://en.wikipedia.org/wiki/Unreal_Engine#UnrealScript) - April 6
 * Code coverage - 100%
