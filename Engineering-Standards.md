@@ -7,5 +7,6 @@ A list of engineering standards we follow.
 * Pick features from the [project board](https://github.com/garageScript/databases/projects/1). They are ranked by priority.
 
 # Work flow
-* Make sure you tag your issue in your commit. 
-  * For example: `git commit -m 'closes #22: Adds a logging module'`
+* Make sure you tag your issue in your commit that. The example below references this [logging issue](https://github.com/garageScript/databases/issues/15)
+  * `git commit -m 'updates #15: Adds testing to logging module'`
+  * `git commit -m 'closes #15: fixes test cases from code review'`
