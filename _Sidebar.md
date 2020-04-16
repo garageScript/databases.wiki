@@ -6,3 +6,4 @@
 
 # Engineering
 * [Coding Standards](https://github.com/garageScript/databases/wiki/Engineering-Standards)
+* [Logging Module](https://github.com/garageScript/databases/wiki/Logging-Module)
