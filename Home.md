@@ -6,8 +6,12 @@ To familiarize yourself, start with the [User Interface](https://github.com/gara
 Mondays at 2pm PST at on [Google Hangouts](https://hangouts.google.com/call/J-jfy9otHgnSPBlvg1S6AEEE)
 Sprint names are named after planets, from smallest to largest.
 
-# [Wolfram Language](https://en.wikipedia.org/wiki/Wolfram_Language) - April 20
+# [X....]() - April 27
 * Complete modules
+
+# [Wolfram Language](https://en.wikipedia.org/wiki/Wolfram_Language) - April 20
+* 3 Prs
+* Logging Module! [Documentation](https://github.com/garageScript/databases/wiki/Logging-Module)
 
 # [VimScript](https://en.wikipedia.org/wiki/Vim_(text_editor)#Vim_script) - April 13
 * 1 PR merged - precommit and prepush hooks.
