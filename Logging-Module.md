@@ -9,7 +9,7 @@ Instead of your typical `console.log`, we use a logging component.
 
 2. Replace `console.log` to `logger.info`.
 
-    * Exmaple: `logger.info('function has successfuly run')`
+    * Exmaple: `logger.info('function has successfully run')`
 
 3. You can add logger with any information you want to log and apply different levels according to its importance.
 
@@ -21,4 +21,4 @@ Instead of your typical `console.log`, we use a logging component.
 
 4. Output
 
-    ![image](https://user-images.githubusercontent.com/61715204/80064251-93c2bb00-8572-11ea-86ba-5dde3d0b1e20.png)
+    ![image](https://user-images.githubusercontent.com/61715204/80064780-d9cc4e80-8573-11ea-8aab-58fcd3c3d609.png)
