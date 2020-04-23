@@ -3,13 +3,13 @@ Instead of your typical `console.log`, we use a logging component.
 
 # How to use
 
-1. Logging module is in `lib` folder. Import `lib/log.js`
+1. Logging module is in `lib` folder. Import `lib/log.js` and pass `__filename` in as an argument.
 
-    Exmaple: `const logger = require('./lib/log')`
+    * Exmaple: `const logger = require('./lib/log')(__filename)`
 
 2. Replace `console.log` to `logger.info`.
 
-    Exmaple: `logger.info('function has successfuly run')`
+    * Exmaple: `logger.info('function has successfuly run')`
 
 3. You can apply different levels according to its importance.
 
