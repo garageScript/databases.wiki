@@ -7,7 +7,7 @@ Instead of your typical `console.log`, we use a logging component.
 
     * Exmaple: `const logger = require('./lib/log')(__filename)`
 
-2. Replace `console.log` to `logger.info`.
+2. Replace `console.log`(or any information you want to log) to `logger.info`.
 
     * Exmaple: `logger.info('function has successfuly run')`
 
