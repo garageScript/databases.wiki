@@ -21,4 +21,4 @@ Instead of your typical `console.log`, we use a logging component.
 
 # Output
 
-    ![image](https://user-images.githubusercontent.com/61715204/80064780-d9cc4e80-8573-11ea-8aab-58fcd3c3d609.png)
+![image](https://user-images.githubusercontent.com/61715204/80064780-d9cc4e80-8573-11ea-8aab-58fcd3c3d609.png)
