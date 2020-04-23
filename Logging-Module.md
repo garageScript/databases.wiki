@@ -17,7 +17,7 @@ Instead of your typical `console.log`, we use a logging component.
     |---|---|---|
     | 0  | Error  | `logger.error('an error has occured')`  |
     | 1  | Warn  | `logger.warn('warning!')`  |
-    | 2  | Info  | `logger.info('function has successfuly run')`  |
+    | 2  | Info  | `logger.info('function has successfully run')`  |
 
 4. Output
 
