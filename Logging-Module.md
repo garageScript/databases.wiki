@@ -7,11 +7,11 @@ Instead of your typical `console.log`, we use a logging component.
 
     * Exmaple: `const logger = require('./lib/log')(__filename)`
 
-2. Replace `console.log`(or any information you want to log) to `logger.info`.
+2. Replace `console.log` to `logger.info`.
 
     * Exmaple: `logger.info('function has successfuly run')`
 
-3. You can apply different levels according to its importance.
+3. You can add logger with any information you want to log and apply different levels according to its importance.
 
     | Inportance  | Level  | Example  |
     |---|---|---|
