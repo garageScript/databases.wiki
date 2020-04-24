@@ -23,7 +23,10 @@ Renders the signup page
 * Renders the databases page
 
 ## /logout
-Destroys user's session cookies
+Destroys user's session cookies and redirects to `/` landing page.
+
+## /emailConfirmation/:token
+Confirms the user email and redirects to the correct page.
 
 APIs you need
 ## POST `/api/session`
