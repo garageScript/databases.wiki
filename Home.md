@@ -6,8 +6,10 @@ To familiarize yourself, start with the [User Interface](https://github.com/gara
 Mondays at 2pm PST at on [Google Hangouts](https://hangouts.google.com/call/J-jfy9otHgnSPBlvg1S6AEEE)
 Sprint names are named after planets, from smallest to largest.
 
-# [X....]() - April 27
-* Complete modules
+# YAML - May 4
+
+# XML - April 27
+* 1 Pr merged in - Readme update
 
 # [Wolfram Language](https://en.wikipedia.org/wiki/Wolfram_Language) - April 20
 * 3 Prs
