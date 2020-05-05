@@ -7,6 +7,7 @@ Mondays at 2pm PST at on [Google Hangouts](https://hangouts.google.com/call/J-jf
 Sprint names are named after planets, from smallest to largest.
 
 # YAML - May 4
+* 1 PR merged in - [Logger update, takes in more arguments](https://github.com/garageScript/databases/pull/38/files).
 
 # XML - April 27
 * 1 Pr merged in - Readme update
