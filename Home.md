@@ -6,6 +6,13 @@ To familiarize yourself, start with the [User Interface](https://github.com/gara
 Mondays at 2pm PST at on [Google Hangouts](https://hangouts.google.com/call/J-jfy9otHgnSPBlvg1S6AEEE)
 Sprint names are named after planets, from smallest to largest.
 
+# Sprint Kickoff!
+* 4 PRs merged
+  * Signup / login helper functions + validations
+  * Psql injection security bug fix
+
+---
+
 # ZML - May 11
 * 1 PR merged in - [Mailer module complete](https://github.com/garageScript/databases/pull/41)
 
