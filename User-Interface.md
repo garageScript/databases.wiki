@@ -44,7 +44,7 @@ User Interactions
 * Resend Email - Results in `Your email has been sent message`. 
 
 ## (External Page) Email Confirmation
-User Interactions
+Update - Replaced by reset password
 * Button / link for users to confirm their email.
 
 ## Database Setup
