@@ -90,7 +90,7 @@ Used by
 {
   type: 'email',
   category: 'resetPassword',
-  value: 'userEmail@email.com'
+  email: 'userEmail@email.com'
 }
 ```
 ### Response
