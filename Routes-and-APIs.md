@@ -25,9 +25,6 @@ Renders the signup page
 ## /logout
 Destroys user's session cookies and redirects to `/` landing page.
 
-## /emailConfirmation/:token
-Confirms the user email and redirects to the correct page.
-
 APIs you need
 ## POST `/api/session`
 Used by:
@@ -86,13 +83,13 @@ Used by
 
 ## POST `/api/notification`
 Used by
-* [Confirm Email](https://github.com/garageScript/databases/wiki/User-Interface#confirm-email) - Resend Email
+* [Reset Password Email](https://github.com/garageScript/databases/wiki/User-Interface#confirm-email) - Send Password Reset Email
 
 ### Request Body
 ```
 {
   type: 'email',
-  category: 'confirmation'
+  category: 'resetPassword'
 }
 ```
 ### Response
