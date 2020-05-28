@@ -89,7 +89,8 @@ Used by
 ```
 {
   type: 'email',
-  category: 'resetPassword'
+  category: 'resetPassword',
+  value: 'userEmail@email.com'
 }
 ```
 ### Response
