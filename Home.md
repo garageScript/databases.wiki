@@ -6,7 +6,13 @@ To familiarize yourself, start with the [User Interface](https://github.com/gara
 Mondays at 2pm PST at on [Google Hangouts](https://hangouts.google.com/call/J-jfy9otHgnSPBlvg1S6AEEE)
 Sprint names are named after planets, from smallest to largest.
 
+# June 8, 2020 [Charles Darwin](https://en.wikipedia.org/wiki/Charles_Darwin)
+
 # June 1, 2020 [Anders Celcius](https://www.biography.com/scientist/anders-celsius)
+* 6 PRs merged
+  * Start / Stop server
+  * setDBPassword function
+  * Signup function completely working
 
 # May 25, 2020 [George Berkeley](https://en.wikipedia.org/wiki/George_Berkeley)
 * 3 PRs merged
