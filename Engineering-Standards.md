@@ -1,6 +1,14 @@
 # Intro
 A list of engineering standards we follow.
 
+# File overview
+Written in layers:
+
+1. `index.js` is the entry point
+2. `server.js` starts and stops the server
+3. `router.js` handlers all the routing functions and calls the files from the next layer
+4. All the helper functions we have been using to power the app.
+
 # Feature Submission
 * Make sure to have 100% code coverage. We don't want any uncovered cases due to the nature of the project (databases)
 * Only merge when you have 2 or more approvals from admins
