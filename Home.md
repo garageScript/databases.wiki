@@ -9,6 +9,7 @@ Sprint names are named after planets, from smallest to largest.
 # June 8, 2020 [Charles Darwin](https://en.wikipedia.org/wiki/Charles_Darwin)
 
 # June 1, 2020 [Anders Celcius](https://www.biography.com/scientist/anders-celsius)
+* New student! Alice
 * 6 PRs merged
   * Start / Stop server
   * setDBPassword function
