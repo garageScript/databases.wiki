@@ -6,7 +6,10 @@ To familiarize yourself, start with the [User Interface](https://github.com/gara
 Mondays at 3pm PST at on [Google Hangouts](https://hangouts.google.com/call/J-jfy9otHgnSPBlvg1S6AEEE)
 Sprint names are named after planets, from smallest to largest.
 
+# June 15, 2020 [Albert Einstein](https://en.wikipedia.org/wiki/Albert_Einstein)
+
 # June 8, 2020 [Charles Darwin](https://en.wikipedia.org/wiki/Charles_Darwin)
+* 0 PRs merged
 
 # June 1, 2020 [Anders Celcius](https://www.biography.com/scientist/anders-celsius)
 * New student! Alice
