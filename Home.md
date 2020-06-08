@@ -24,7 +24,7 @@ Sprint names are named after planets, from smallest to largest.
   * sendPasswordReset Email function
   * userSignup
 
-# Sprint Kickoff (Scientists)! Albert Einstein
+# Sprint Kickoff (Scientists)! [Aristotle](https://en.wikipedia.org/wiki/Aristotle)
 * 4 PRs merged
   * Signup / login helper functions + validations
   * SQL injection security bug fix
