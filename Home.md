@@ -3,7 +3,7 @@ This app helps users acquire databases quickly so they can learn it.
 To familiarize yourself, start with the [User Interface](https://github.com/garageScript/databases/wiki/User-Interface)
 
 # Sprint Updates
-Mondays at 3pm PST at on [Google Hangouts](https://hangouts.google.com/call/J-jfy9otHgnSPBlvg1S6AEEE)
+Mondays at 3pm PST at on [Google Hangouts](https://hangouts.google.com/call/J-jfy9otHgnSPBlvg1S6AEEE).
 Sprint names are named after scientists, from A to Z
 
 # June 15, 2020 [Albert Einstein](https://en.wikipedia.org/wiki/Albert_Einstein)
