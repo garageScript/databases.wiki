@@ -12,12 +12,12 @@ Sprint names are named after scientists, from A to Z
 * Database Content
 
 # June 15, 2020 [Albert Einstein](https://en.wikipedia.org/wiki/Albert_Einstein)
-* 9 PRs merged
-  * API for resetting user password
-  * FE Integration tests setup
-  * Standardized API responses codes
-  * Login Logout API
-  * Signup / Delete user
+Most productive sprint in the history of this project, 9 PRs merged!
+* Majority of the API functionality is complete (Signup, Login, logout, delete user, reset password). 
+* API Response codes are standardized.
+* Front End Integration tests are setup, which kicks off this sprint to build out the Front End
+
+This sprint's goal is to build Front End and write out content for students to learn about the different databases that are used in production: PostGres, MongoDB, Neo4j. Each Database covers a different spectrum: SQL DB, NOSQL DB, Graph DB, respectively.
 
 # June 8, 2020 [Charles Darwin](https://en.wikipedia.org/wiki/Charles_Darwin)
 * 0 PRs merged
