@@ -13,6 +13,7 @@ Sprint names are named after scientists, from A to Z
 
 # June 22, 2020 [Benjamin Franklin](https://en.wikipedia.org/wiki/Benjamin_Franklin)
 - 0 PRs
+- [Postgres Content](https://github.com/garageScript/databases/issues/97)
 
 # June 15, 2020 [Albert Einstein](https://en.wikipedia.org/wiki/Albert_Einstein)
 Most productive sprint in the history of this project, 9 PRs merged!
