@@ -7,9 +7,10 @@ Mondays at 3pm PST at on [Google Hangouts](https://hangouts.google.com/call/J-jf
 Sprint names are named after scientists, from A to Z
 
 # June 29, 2020 [Galileo Galilei](https://en.wikipedia.org/wiki/Galileo_Galilei)
-* Goal - Finish UI
-* Database API
-* Database Content
+* 4 PRs
+  * Signin UI
+  * Continuous Integration (CI) - Continuous Deployment (CD) Complete
+  * Database Content - Postgres
 
 # June 22, 2020 [Benjamin Franklin](https://en.wikipedia.org/wiki/Benjamin_Franklin)
 - 0 PRs
