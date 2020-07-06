@@ -10,7 +10,7 @@ Sprint names are named after scientists, from A to Z
 * Goal - Core User Experience
 * 3 PRs
   * Fix PG Module (remove unsupported commands to get the functions to work)
-  * Signup Page
+  * Signup Page (with issues)
   * Set DB Page
 
 # June 29, 2020 [Galileo Galilei](https://en.wikipedia.org/wiki/Galileo_Galilei)
