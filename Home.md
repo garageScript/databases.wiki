@@ -8,6 +8,10 @@ Sprint names are named after scientists, from A to Z
 
 # July 6, 2020 [Hippocrates](https://en.wikipedia.org/wiki/Hippocrates)
 * Goal - Core User Experience
+* 3 PRs
+  * Fix PG Module (remove unsupported commands to get the functions to work)
+  * Signup Page
+  * Set DB Page
 
 # June 29, 2020 [Galileo Galilei](https://en.wikipedia.org/wiki/Galileo_Galilei)
 * 4 PRs
