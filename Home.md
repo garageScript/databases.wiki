@@ -6,8 +6,11 @@ To familiarize yourself, start with the [User Interface](https://github.com/gara
 Mondays at 3pm PST at on [Google Hangouts](https://hangouts.google.com/call/J-jfy9otHgnSPBlvg1S6AEEE).
 Sprint names are named after scientists, from A to Z
 
+# July 20, 2020 [John Jameson](https://en.wikipedia.org/wiki/Jameson_Irish_Whiskey)
+
 # July 13, 2020 [Keisuke Ito](https://www.famousscientists.org/keisuke-ito/)
-* Goal - Core User Experience (create a POSTGRES database)
+* 4 PRs
+  * Add User Sessions
 
 # July 6, 2020 [Hippocrates](https://en.wikipedia.org/wiki/Hippocrates)
 * Goal - Core User Experience
