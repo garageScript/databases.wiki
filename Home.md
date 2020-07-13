@@ -11,6 +11,8 @@ Sprint names are named after scientists, from A to Z
 # July 13, 2020 [Keisuke Ito](https://www.famousscientists.org/keisuke-ito/)
 * 4 PRs
   * Add User Sessions
+  * EJS Partials
+  * Lowercase username and email user inputs
 
 # July 6, 2020 [Hippocrates](https://en.wikipedia.org/wiki/Hippocrates)
 * Goal - Core User Experience
