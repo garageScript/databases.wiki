@@ -8,7 +8,9 @@ Sprint names are named after scientists, from A to Z
 
 # July 20, 2020 [John Jameson](https://en.wikipedia.org/wiki/Jameson_Irish_Whiskey)
 * 9 PRs
-  * Landing Page
+  * Landing page, Database page, reset password page, 
+  * Fix signin, signup bugs.
+  * Signout functionality
 
 # July 13, 2020 [Keisuke Ito](https://www.famousscientists.org/keisuke-ito/)
 * 4 PRs
