@@ -6,6 +6,9 @@ To familiarize yourself, start with the [User Interface](https://github.com/gara
 Mondays at 3pm PST at on [Google Hangouts](https://hangouts.google.com/call/J-jfy9otHgnSPBlvg1S6AEEE).
 Sprint names are named after scientists, from A to Z
 
+# July 27, 2020 [Johannes Kepler](https://en.wikipedia.org/wiki/Johannes_Kepler)
+* Goal: Allow c0d3.com students to try out PostGres Database / Tutorial + Get Feedback.
+
 # July 20, 2020 [John Jameson](https://en.wikipedia.org/wiki/Jameson_Irish_Whiskey)
 * 9 PRs
   * Landing page, Database page, reset password page, 
