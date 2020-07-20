@@ -7,6 +7,8 @@ Mondays at 3pm PST at on [Google Hangouts](https://hangouts.google.com/call/J-jf
 Sprint names are named after scientists, from A to Z
 
 # July 20, 2020 [John Jameson](https://en.wikipedia.org/wiki/Jameson_Irish_Whiskey)
+* 9 PRs
+  * Landing Page
 
 # July 13, 2020 [Keisuke Ito](https://www.famousscientists.org/keisuke-ito/)
 * 4 PRs
