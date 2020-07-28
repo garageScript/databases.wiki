@@ -9,6 +9,7 @@ Sprint names are named after scientists, from A to Z
 * Goal: Allow c0d3.com students to try out PostGres Database / Tutorial + Get Feedback.
 * Blockers:
   * User Onboarding
+  * User signup flow (get rid of username)
 
 # July 27, 2020 [Johannes Kepler](https://en.wikipedia.org/wiki/Johannes_Kepler)
 * 6 PRs
