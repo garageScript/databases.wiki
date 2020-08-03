@@ -6,15 +6,19 @@ To familiarize yourself, start with the [User Interface](https://github.com/gara
 Mondays at 3pm PST at on [Google Hangouts](https://hangouts.google.com/call/J-jfy9otHgnSPBlvg1S6AEEE).
 Sprint names are named after scientists, from A to Z
 
-# August 3, 2020 [Ada Lovelace](https://en.wikipedia.org/wiki/Ada_Lovelace)
+# August 10, 2020 [Samuel Morse](https://www.famousscientists.org/samuel-morse/)
 * Goal: Allow c0d3.com students to try out PostGres Database / Tutorial + Get Feedback.
 * Blockers:
   * User Onboarding - Email Problems
   * Messaging 
-  * Routing
   * Create Database Button
   * doesUserHavePostgres helper function
   * User signup flow (get rid of username)
+
+# August 3, 2020 [Ada Lovelace](https://en.wikipedia.org/wiki/Ada_Lovelace)
+* 3 PRS Merged
+  * Create Postgres Account
+  * Routing
 
 # July 27, 2020 [Johannes Kepler](https://en.wikipedia.org/wiki/Johannes_Kepler)
 * 6 PRs
