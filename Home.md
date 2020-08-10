@@ -6,14 +6,23 @@ To familiarize yourself, start with the [User Interface](https://github.com/gara
 Mondays at 3pm PST at on [Google Hangouts](https://hangouts.google.com/call/J-jfy9otHgnSPBlvg1S6AEEE).
 Sprint names are named after scientists, from A to Z
 
-# August 10, 2020 [Samuel Morse](https://www.famousscientists.org/samuel-morse/)
+# August 17, 2020 [Isaac Newton](https://en.wikipedia.org/wiki/Isaac_Newton)
 * Goal: Allow c0d3.com students to try out PostGres Database / Tutorial + Get Feedback.
 * Blockers:
+  * remove setdb page
+  * [bug] - after setting password, user is not logged in
+  * Prefill in markdown
   * User Onboarding - Email Problems
-  * Messaging 
-  * Create Database Button
   * doesUserHavePostgres helper function
-  * User signup flow (get rid of username)
+  * Create Database Button
+  * Indentation fixes.
+  * Messaging (why we need your email, etc.)
+
+# August 10, 2020 [Samuel Morse](https://www.famousscientists.org/samuel-morse/)
+* 3 PRs
+  * bug - connect to postgres port issue.
+  * consistent landing pages
+  * easier signup process without username
 
 # August 3, 2020 [Ada Lovelace](https://en.wikipedia.org/wiki/Ada_Lovelace)
 * 3 PRS Merged
