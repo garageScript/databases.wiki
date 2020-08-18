@@ -6,7 +6,7 @@ To familiarize yourself, start with the [User Interface](https://github.com/gara
 Mondays at 3pm PST at on [Google Hangouts](https://hangouts.google.com/call/J-jfy9otHgnSPBlvg1S6AEEE).
 Sprint names are named after scientists, from A to Z
 
-# August 17, 2020 [Isaac Newton](https://en.wikipedia.org/wiki/Isaac_Newton)
+# August 24, 2020 [Robert Oppenheimer](https://en.wikipedia.org/wiki/J._Robert_Oppenheimer)
 * Goal: Allow c0d3.com students to try out PostGres Database / Tutorial + Get Feedback.
 * Blockers:
   * remove setdb page
@@ -14,9 +14,12 @@ Sprint names are named after scientists, from A to Z
   * Prefill in markdown
   * User Onboarding - Email Problems
   * doesUserHavePostgres helper function
-  * Create Database Button
+  * Create Database Button (conditional)
   * Indentation fixes.
   * Messaging (why we need your email, etc.)
+
+# August 17, 2020 [Isaac Newton](https://en.wikipedia.org/wiki/Isaac_Newton)
+* 1 PR - create database button
 
 # August 10, 2020 [Samuel Morse](https://www.famousscientists.org/samuel-morse/)
 * 3 PRs
