@@ -10,12 +10,12 @@ Sprint names are named after scientists, from A to Z
 * Goal: Allow c0d3.com students to try out PostGres Database / Tutorial + Get Feedback.
 * Blockers:
   * remove setdb page
-  * [bug] - after setting password, user is not logged in
-  * Prefill in markdown
+  * ~~[bug] - after setting password, user is not logged in~~
+  * ~~Prefill in markdown~~
   * User Onboarding - Email Problems
   * doesUserHavePostgres helper function
-  * Create Database Button (conditional)
-  * Indentation fixes.
+  * ~~Create Database Button (conditional)~~
+  * ~~Indentation fixes.~~
   * Messaging (why we need your email, etc.)
 
 # August 17, 2020 [Isaac Newton](https://en.wikipedia.org/wiki/Isaac_Newton)
