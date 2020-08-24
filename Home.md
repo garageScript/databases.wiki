@@ -6,17 +6,24 @@ To familiarize yourself, start with the [User Interface](https://github.com/gara
 Mondays at 3pm PST at on [Google Hangouts](https://hangouts.google.com/call/J-jfy9otHgnSPBlvg1S6AEEE).
 Sprint names are named after scientists, from A to Z
 
+# August 31, 2020 [Blaise Pascal](https://www.famousscientists.org/blaise-pascal/)
+* Blockers
+  * User Onboarding - Email Problems (Outlook, yahoo) - sz
+  * doesUserHavePostgres helper function
+  * UI - Users should not be able to create a new DB if they already have one
+  * Messaging (why we need your email, etc.)
+  * Add MongoDB - CarlosDB
+  * ElasticSearch - Hoie
+  * Write Tutorial for Neo4J - sz
+
 # August 24, 2020 [Robert Oppenheimer](https://en.wikipedia.org/wiki/J._Robert_Oppenheimer)
 * Goal: Allow c0d3.com students to try out PostGres Database / Tutorial + Get Feedback.
 * Blockers:
-  * remove setdb page
+  * ~~remove setdb page~~
   * ~~[bug] - after setting password, user is not logged in~~
   * ~~Prefill in markdown~~
-  * User Onboarding - Email Problems
-  * doesUserHavePostgres helper function
   * ~~Create Database Button (conditional)~~
   * ~~Indentation fixes.~~
-  * Messaging (why we need your email, etc.)
 
 # August 17, 2020 [Isaac Newton](https://en.wikipedia.org/wiki/Isaac_Newton)
 * 1 PR - create database button
