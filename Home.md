@@ -6,15 +6,20 @@ To familiarize yourself, start with the [User Interface](https://github.com/gara
 Mondays at 3pm PST at on [Google Hangouts](https://hangouts.google.com/call/J-jfy9otHgnSPBlvg1S6AEEE).
 Sprint names are named after scientists, from A to Z
 
-# August 31, 2020 [Blaise Pascal](https://www.famousscientists.org/blaise-pascal/)
+# September 7, 2020 [Ernest Rutherford](https://en.wikipedia.org/wiki/Ernest_Rutherford)
 * Blockers
   * User Onboarding - Email Problems (Outlook, yahoo) - sz
-  * doesUserHavePostgres helper function
-  * UI - Users should not be able to create a new DB if they already have one
-  * Messaging (why we need your email, etc.)
-  * Add MongoDB - CarlosDB
-  * ElasticSearch - Hoie
-  * Write Tutorial for Neo4J - sz
+  * [In progress board](https://github.com/garageScript/databases/projects/1)
+    * doesUserHavePostgres helper function
+    * UI - Users should not be able to create a new DB if they already have one
+    * Messaging (why we need your email, etc.)
+    * Write Tutorial for Neo4J - sz
+
+# August 31, 2020 [Blaise Pascal](https://www.famousscientists.org/blaise-pascal/)
+* 3 PRS
+  * Fix Pg module (solves bug with node 14)
+  * Neo4J Service
+  * ElasticSearch DB
 
 # August 24, 2020 [Robert Oppenheimer](https://en.wikipedia.org/wiki/J._Robert_Oppenheimer)
 * Goal: Allow c0d3.com students to try out PostGres Database / Tutorial + Get Feedback.
