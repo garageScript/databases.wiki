@@ -6,7 +6,8 @@ To familiarize yourself, start with the [User Interface](https://github.com/gara
 Mondays at 3pm PST at on [Google Hangouts](https://hangouts.google.com/call/J-jfy9otHgnSPBlvg1S6AEEE).
 Sprint names are named after scientists, from A to Z
 
-# September 14, 2020 []()
+# September 14, 2020 [Erwin Schrödinger](https://en.wikipedia.org/wiki/Erwin_Schr%C3%B6dinger)
+* Finish - Plan for beta launch
 * Blockers
   * User Onboarding - Email Problems (Outlook, yahoo) - sz
   * Write Tutorial for Neo4J - sz
