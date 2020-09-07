@@ -6,14 +6,18 @@ To familiarize yourself, start with the [User Interface](https://github.com/gara
 Mondays at 3pm PST at on [Google Hangouts](https://hangouts.google.com/call/J-jfy9otHgnSPBlvg1S6AEEE).
 Sprint names are named after scientists, from A to Z
 
-# September 7, 2020 [Ernest Rutherford](https://en.wikipedia.org/wiki/Ernest_Rutherford)
+# September 14, 2020 []()
 * Blockers
   * User Onboarding - Email Problems (Outlook, yahoo) - sz
+  * Write Tutorial for Neo4J - sz
+  * Write Tutorial for ElasticSearch - sz
   * [In progress board](https://github.com/garageScript/databases/projects/1)
-    * doesUserHavePostgres helper function
-    * UI - Users should not be able to create a new DB if they already have one
-    * Messaging (why we need your email, etc.)
-    * Write Tutorial for Neo4J - sz
+
+# September 7, 2020 [Ernest Rutherford](https://en.wikipedia.org/wiki/Ernest_Rutherford)
+* 7 PRs merged
+  * Conditional create postgres
+  * Working postgres end to end!
+* Try Postgres DB
 
 # August 31, 2020 [Blaise Pascal](https://www.famousscientists.org/blaise-pascal/)
 * 3 PRS
