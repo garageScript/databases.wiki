@@ -23,3 +23,6 @@ Node-postgres [click here](https://node-postgres.com/) to setup and perform quer
 
 Indexes - Create indexes on these columns to make lookups fast.
 * email: users are logging in with email
+
+# MongoDB
+* [How to create admin user](https://docs.mongodb.com/manual/tutorial/enable-authentication/)
