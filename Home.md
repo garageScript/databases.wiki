@@ -6,13 +6,18 @@ To familiarize yourself, start with the [User Interface](https://github.com/gara
 Mondays at 3pm PST at on [Google Hangouts](https://hangouts.google.com/call/J-jfy9otHgnSPBlvg1S6AEEE).
 Sprint names are named after scientists, from A to Z
 
-# September 14, 2020 [Erwin Schrödinger](https://en.wikipedia.org/wiki/Erwin_Schr%C3%B6dinger)
-* Finish - Plan for beta launch
-* Blockers
+# September 21, 2020 [Nikola Tesla](https://en.wikipedia.org/wiki/Nikola_Tesla)
+* Launch Setup - Analytics & logs (error).
+* Finish other databases
+* MISC - Content
   * User Onboarding - Email Problems (Outlook, yahoo) - sz
   * Write Tutorial for Neo4J - sz
   * Write Tutorial for ElasticSearch - sz
   * [In progress board](https://github.com/garageScript/databases/projects/1)
+
+# September 14, 2020 [Erwin Schrödinger](https://en.wikipedia.org/wiki/Erwin_Schr%C3%B6dinger)
+* End to end Postgres Works - soft launch.
+* 3 PRs - Postgres complete. Started Elastic Search and MongoDB
 
 # September 7, 2020 [Ernest Rutherford](https://en.wikipedia.org/wiki/Ernest_Rutherford)
 * 7 PRs merged
