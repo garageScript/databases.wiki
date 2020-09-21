@@ -7,7 +7,7 @@ Mondays at 3pm PST at on [Google Hangouts](https://hangouts.google.com/call/J-jf
 Sprint names are named after scientists, from A to Z
 
 # September 28, 2020 [Harold Urey](https://www.famousscientists.org/harold-urey/)
-* Launch Setup - Analytics & logs (error).
+* Launch Setup - logs (error).
 * Finish other databases
 * MISC - Content
   * User Onboarding - Email Problems (Outlook, yahoo) - sz
