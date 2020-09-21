@@ -6,7 +6,7 @@ To familiarize yourself, start with the [User Interface](https://github.com/gara
 Mondays at 3pm PST at on [Google Hangouts](https://hangouts.google.com/call/J-jfy9otHgnSPBlvg1S6AEEE).
 Sprint names are named after scientists, from A to Z
 
-# September 21, 2020 [Nikola Tesla](https://en.wikipedia.org/wiki/Nikola_Tesla)
+# September 28, 2020 [Harold Urey](https://www.famousscientists.org/harold-urey/)
 * Launch Setup - Analytics & logs (error).
 * Finish other databases
 * MISC - Content
@@ -14,6 +14,10 @@ Sprint names are named after scientists, from A to Z
   * Write Tutorial for Neo4J - sz
   * Write Tutorial for ElasticSearch - sz
   * [In progress board](https://github.com/garageScript/databases/projects/1)
+
+# September 21, 2020 [Nikola Tesla](https://en.wikipedia.org/wiki/Nikola_Tesla)
+1 PR merged - We now have analytics.
+Launch on HN in 15 hours! ( September 22, 2020 at 7am )
 
 # September 14, 2020 [Erwin Schrödinger](https://en.wikipedia.org/wiki/Erwin_Schr%C3%B6dinger)
 * End to end Postgres Works - soft launch.
