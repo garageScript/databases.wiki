@@ -10,3 +10,8 @@ When generating passwords, use a tool like [passwordsgenerator.net](https://pass
   * `create user learndb with password 'wQhw6XHxacds9sX4' CREATEDB CREATEROLE;`
 * Create a database with the user as owner
   * `create database learndb owner learndb;`
+
+## CI Job
+We currently use a server, songz.dev, to run our CI jobs. We followed the [setup instructions for self hosted runners](https://docs.github.com/en/free-pro-team@latest/actions/hosting-your-own-runners/adding-self-hosted-runners)
+
+* To configure the runner's `.env` variables, modify the `.env` file in the downloaded folder
