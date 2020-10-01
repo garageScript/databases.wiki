@@ -6,14 +6,28 @@ To familiarize yourself, start with the [User Interface](https://github.com/gara
 Mondays at 3pm PST at on [Google Hangouts](https://hangouts.google.com/call/J-jfy9otHgnSPBlvg1S6AEEE).
 Sprint names are named after scientists, from A to Z
 
-# September 28, 2020 [Harold Urey](https://www.famousscientists.org/harold-urey/)
-* Launch Setup - logs (error).
-* Finish other databases
+# October 5, 2020 [Leonardo Da Vinci](https://en.wikipedia.org/wiki/Leonardo_da_Vinci)
+* Good Readme
+* Docker image - come with all the databases.
+* ArangoDB & MongoDB
+* Integration Doc - db ppl to add their db into our service.
 * MISC - Content
   * User Onboarding - Email Problems (Outlook, yahoo) - sz
-  * Write Tutorial for Neo4J - sz
-  * Write Tutorial for ElasticSearch - sz
   * [In progress board](https://github.com/garageScript/databases/projects/1)
+
+# September 28, 2020 [Harold Urey](https://www.famousscientists.org/harold-urey/)
+* [Launched](https://news.ycombinator.com/item?id=24554675) - 
+* 11 PRs
+  * Link, text, and credential cleanup for the launch.
+  * Working ElasticSearch
+  * HN Launch banner
+  * See and create databases w/o login
+  * Code highlighting
+  * Refactored databases page to avoid code duplication
+  * Update Readme.
+* Finish other databases - Wrapped up ElasticSearch & Postgres.
+* Remove Neo4J - replaced with arangodb.
+* Setup Arangodb
 
 # September 21, 2020 [Nikola Tesla](https://en.wikipedia.org/wiki/Nikola_Tesla)
 1 PR merged - We now have analytics.
