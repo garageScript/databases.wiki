@@ -6,14 +6,17 @@ To familiarize yourself, start with the [User Interface](https://github.com/gara
 Mondays at 3pm PST at on [Google Hangouts](https://hangouts.google.com/call/J-jfy9otHgnSPBlvg1S6AEEE).
 Sprint names are named after scientists, from A to Z
 
-# October 5, 2020 [Leonardo Da Vinci](https://en.wikipedia.org/wiki/Leonardo_da_Vinci)
+# October 27, 2020
 * Good Readme
 * Docker image - come with all the databases.
-* ArangoDB & MongoDB
+* MongoDB
 * Integration Doc - db ppl to add their db into our service.
 * MISC - Content
   * User Onboarding - Email Problems (Outlook, yahoo) - sz
   * [In progress board](https://github.com/garageScript/databases/projects/1)
+
+# October 5-20, 2020 [Leonardo Da Vinci](https://en.wikipedia.org/wiki/Leonardo_da_Vinci)
+* ArangoDB Complete!
 
 # September 28, 2020 [Harold Urey](https://www.famousscientists.org/harold-urey/)
 * [Launched](https://news.ycombinator.com/item?id=24554675) - 
