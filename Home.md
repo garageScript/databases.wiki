@@ -6,7 +6,7 @@ To familiarize yourself, start with the [User Interface](https://github.com/gara
 Mondays at 3pm PST at on [Google Hangouts](https://hangouts.google.com/call/J-jfy9otHgnSPBlvg1S6AEEE).
 Sprint names are named after scientists, from A to Z
 
-# October 27, 2020
+# October 27, 2020 [Sergei Winogradsky](https://www.famousscientists.org/sergei-winogradsky/)
 * Good Readme
 * Docker image - come with all the databases.
 * MongoDB
